@@ -1,0 +1,126 @@
+{
+  "use-case:rm-meeting-preparation-copilot": {
+    "title": "RM Meeting Preparation Copilot",
+    "url": "/use-case-studio/rm-meeting-preparation-copilot"
+  },
+  "programme:relationship-intelligence": {
+    "title": "Relationship intelligence platform (RM + AI-native CRM)",
+    "url": "/use-case-studio/value-map/relationship-intelligence"
+  },
+  "foundation:context-engineering": {
+    "title": "Context and Retrieval",
+    "url": "/foundations/context-and-retrieval"
+  },
+  "use-case:thin-file-cash-flow-underwriting": {
+    "title": "Thin File Cash Flow Underwriting",
+    "url": "/use-case-studio/thin-file-cash-flow-underwriting"
+  },
+  "use-case:early-warning-signal-engine": {
+    "title": "Early Warning Signal Engine",
+    "url": "/use-case-studio/early-warning-signal-engine"
+  },
+  "foundation:explainability": {
+    "title": "Explainability",
+    "url": "/foundations/explainability"
+  },
+  "use-case:document-intelligence-platform": {
+    "title": "Document Intelligence Platform",
+    "url": "/use-case-studio/document-intelligence-platform"
+  },
+  "programme:sme-command-centre": {
+    "title": "SME financial command centre (AI CFO)",
+    "url": "/use-case-studio/value-map/sme-command-centre"
+  },
+  "use-case:aml-alert-triage-assistant": {
+    "title": "Aml Alert Triage Assistant",
+    "url": "/use-case-studio/aml-alert-triage-assistant"
+  },
+  "use-case:ai-decision-audit-trail": {
+    "title": "AI Decision Audit Trail",
+    "url": "/use-case-studio/ai-decision-audit-trail"
+  },
+  "foundation:ai-governance": {
+    "title": "AI Governance",
+    "url": "/foundations/ai-governance"
+  },
+  "foundation:agentic-ai": {
+    "title": "AI Agents & Agentic AI",
+    "url": "/foundations/agentic-ai"
+  },
+  "foundation:ai-evaluations": {
+    "title": "AI Evaluations",
+    "url": "/foundations/ai-evaluations"
+  },
+  "foundation:ai-transformation-leadership": {
+    "title": "AI Transformation Leadership",
+    "url": "/foundations/ai-transformation-leadership"
+  },
+  "programme:decision-assurance": {
+    "title": "Decision assurance",
+    "url": "/use-case-studio/value-map/decision-assurance"
+  },
+  "foundation:human-in-the-loop": {
+    "title": "Human-in-the-Loop Systems",
+    "url": "/foundations/human-in-the-loop"
+  },
+  "use-case:sme-conversational-banking-assistant": {
+    "title": "SME Conversational Banking Assistant",
+    "url": "/use-case-studio/sme-conversational-banking-assistant"
+  },
+  "use-case:sme-cash-flow-forecaster": {
+    "title": "SME Cash Flow Forecaster",
+    "url": "/use-case-studio/sme-cash-flow-forecaster"
+  },
+  "use-case:loan-application-completeness-checker": {
+    "title": "Loan Application Completeness Checker",
+    "url": "/use-case-studio/loan-application-completeness-checker"
+  },
+  "use-case:credit-memo-drafting-assistant": {
+    "title": "Credit Memo Drafting Assistant",
+    "url": "/use-case-studio/credit-memo-drafting-assistant"
+  },
+  "programme:embedded-finance-insights": {
+    "title": "Embedded finance and insight monetisation",
+    "url": "/use-case-studio/value-map/embedded-finance-insights"
+  },
+  "programme:credit-council": {
+    "title": "Credit decisioning and Credit Council",
+    "url": "/use-case-studio/value-map/credit-council"
+  },
+  "use-case:business-banking-ontology-annotation-layer": {
+    "title": "Business Banking Ontology Annotation Layer",
+    "url": "/use-case-studio/business-banking-ontology-annotation-layer"
+  },
+  "programme:document-intelligence": {
+    "title": "Document intelligence",
+    "url": "/use-case-studio/value-map/document-intelligence"
+  },
+  "programme:financial-crime-intelligence": {
+    "title": "Financial crime intelligence",
+    "url": "/use-case-studio/value-map/financial-crime-intelligence"
+  },
+  "use-case:credit-policy-navigator": {
+    "title": "Credit Policy Navigator",
+    "url": "/use-case-studio/credit-policy-navigator"
+  },
+  "programme:portfolio-intelligence": {
+    "title": "Signal-led portfolio intelligence",
+    "url": "/use-case-studio/value-map/portfolio-intelligence"
+  },
+  "use-case:credit-council-review": {
+    "title": "Credit Council Review",
+    "url": "/use-case-studio/credit-council-review"
+  },
+  "foundation:retrieval-evaluation": {
+    "title": "Retrieval Evaluation",
+    "url": "/foundations/retrieval-evaluation"
+  },
+  "programme:servicing-agents": {
+    "title": "Servicing operations agents",
+    "url": "/use-case-studio/value-map/servicing-agents"
+  },
+  "use-case:continuous-relationship-intelligence": {
+    "title": "Continuous Relationship Intelligence",
+    "url": "/use-case-studio/continuous-relationship-intelligence"
+  }
+}
