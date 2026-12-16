@@ -1,0 +1,66 @@
+name: Publish validated Signals
+on:
+  schedule:
+    - cron: '30 1 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: signals-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: signals-publisher
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Validate without executing candidate code
+        id: candidate
+        run: |
+          date=$(TZ=Asia/Jakarta date -d yesterday +%F)
+          branch="edition/$date"
+          if ! git ls-remote --exit-code --heads origin "$branch" >/dev/null; then
+            echo "No candidate for $date; no publication." >> "$GITHUB_STEP_SUMMARY"
+            echo 'ready=false' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git fetch origin "refs/heads/$branch:refs/remotes/origin/candidate"
+          base=$(git rev-parse HEAD)
+          head=$(git rev-parse refs/remotes/origin/candidate)
+          node --test tests/*.test.js
+          node scripts/validate.js "$base" "$head" --append
+          echo "base=$base" >> "$GITHUB_OUTPUT"
+          echo "head=$head" >> "$GITHUB_OUTPUT"
+          echo "branch=$branch" >> "$GITHUB_OUTPUT"
+          echo 'ready=true' >> "$GITHUB_OUTPUT"
+      - uses: actions/create-github-app-token@v2
+        if: steps.candidate.outputs.ready == 'true'
+        id: app
+        with:
+          client-id: ${{ vars.SIGNALS_PUBLISHER_CLIENT_ID }}
+          private-key: ${{ secrets.SIGNALS_PUBLISHER_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: AIforBusinessBanking-Signals
+          permission-contents: write
+          permission-pull-requests: write
+          permission-checks: read
+      - uses: actions/github-script@v7
+        if: steps.candidate.outputs.ready == 'true'
+        env:
+          BASE_SHA: ${{ steps.candidate.outputs.base }}
+          HEAD_SHA: ${{ steps.candidate.outputs.head }}
+          EDITION_BRANCH: ${{ steps.candidate.outputs.branch }}
+        with:
+          github-token: ${{ steps.app.outputs.token }}
+          script: |
+            const { publish } = require(process.env.GITHUB_WORKSPACE + '/scripts/publish.js');
+            await publish({github, context, core});
