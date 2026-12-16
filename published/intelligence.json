@@ -1,0 +1,3590 @@
+{
+  "schemaVersion": 1,
+  "timezone": "Asia/Jakarta",
+  "storylines": [
+    {
+      "id": "relationship-intelligence",
+      "title": "The changing relationship manager workspace",
+      "track": "relationships",
+      "status": "published",
+      "publishedAt": "2026-11-29",
+      "summary": "Track how AI changes client preparation, relationship insight, acquisition and service. Evaluate evidence of better decisions and customer outcomes alongside productivity claims.",
+      "relatedContent": [
+        {
+          "type": "use-case",
+          "id": "rm-meeting-preparation-copilot",
+          "reason": "Explore the preparation workflow that relationship-assistant developments may change.",
+          "title": "RM Meeting Preparation Copilot",
+          "url": "/use-case-studio/rm-meeting-preparation-copilot"
+        },
+        {
+          "type": "programme",
+          "id": "relationship-intelligence",
+          "reason": "Place individual tools in the wider relationship intelligence programme.",
+          "title": "Relationship intelligence platform (RM + AI-native CRM)",
+          "url": "/use-case-studio/value-map/relationship-intelligence"
+        },
+        {
+          "type": "foundation",
+          "id": "context-engineering",
+          "reason": "Understand how assistants assemble relevant client context.",
+          "title": "Context and Retrieval",
+          "url": "/foundations/context-and-retrieval"
+        }
+      ]
+    },
+    {
+      "id": "ai-credit-decisions",
+      "title": "AI across the credit lifecycle",
+      "track": "credit",
+      "status": "published",
+      "publishedAt": "2026-11-29",
+      "summary": "Follow credit preparation, underwriting, monitoring and collections, distinguishing announced capabilities from measured outcomes and accountable lending decisions.",
+      "relatedContent": [
+        {
+          "type": "use-case",
+          "id": "thin-file-cash-flow-underwriting",
+          "reason": "Connect emerging evidence to cash-flow-based lending decisions.",
+          "title": "Thin File Cash Flow Underwriting",
+          "url": "/use-case-studio/thin-file-cash-flow-underwriting"
+        },
+        {
+          "type": "use-case",
+          "id": "early-warning-signal-engine",
+          "reason": "Explore how credit developments apply to portfolio monitoring.",
+          "title": "Early Warning Signal Engine",
+          "url": "/use-case-studio/early-warning-signal-engine"
+        },
+        {
+          "type": "foundation",
+          "id": "explainability",
+          "reason": "Examine how credit recommendations can be understood and challenged.",
+          "title": "Explainability",
+          "url": "/foundations/explainability"
+        }
+      ]
+    },
+    {
+      "id": "intelligent-banking-operations",
+      "title": "Intelligence in transactions and operations",
+      "track": "transactions",
+      "status": "published",
+      "publishedAt": "2026-11-29",
+      "summary": "Connect payments, cash management, trade and document-processing developments to the work businesses and banking teams need to complete.",
+      "relatedContent": [
+        {
+          "type": "use-case",
+          "id": "document-intelligence-platform",
+          "reason": "Explore the document workflow behind many operational AI applications.",
+          "title": "Document Intelligence Platform",
+          "url": "/use-case-studio/document-intelligence-platform"
+        },
+        {
+          "type": "programme",
+          "id": "sme-command-centre",
+          "reason": "Connect transaction intelligence to practical business cash-flow decisions.",
+          "title": "SME financial command centre (AI CFO)",
+          "url": "/use-case-studio/value-map/sme-command-centre"
+        }
+      ]
+    },
+    {
+      "id": "trust-and-ai-controls",
+      "title": "Trust, financial crime and AI controls",
+      "track": "trust",
+      "status": "published",
+      "publishedAt": "2026-11-29",
+      "summary": "Track identity, fraud, financial crime, model risk and regulation while keeping proposals, effective rules and demonstrated control performance distinct.",
+      "relatedContent": [
+        {
+          "type": "use-case",
+          "id": "aml-alert-triage-assistant",
+          "reason": "Relate financial-crime developments to analyst review and triage.",
+          "title": "Aml Alert Triage Assistant",
+          "url": "/use-case-studio/aml-alert-triage-assistant"
+        },
+        {
+          "type": "use-case",
+          "id": "ai-decision-audit-trail",
+          "reason": "Explore traceable records of AI-supported decisions.",
+          "title": "AI Decision Audit Trail",
+          "url": "/use-case-studio/ai-decision-audit-trail"
+        },
+        {
+          "type": "foundation",
+          "id": "ai-governance",
+          "reason": "Understand the governance foundations behind responsible deployment.",
+          "title": "AI Governance",
+          "url": "/foundations/ai-governance"
+        }
+      ]
+    },
+    {
+      "id": "banking-ai-capabilities",
+      "title": "The capabilities behind banking AI",
+      "track": "capabilities",
+      "status": "published",
+      "publishedAt": "2026-11-29",
+      "summary": "Follow models, agents, retrieval, data infrastructure and evaluations through their implications for reliable banking workflows.",
+      "relatedContent": [
+        {
+          "type": "foundation",
+          "id": "agentic-ai",
+          "reason": "Understand the agent concepts behind new product announcements.",
+          "title": "AI Agents & Agentic AI",
+          "url": "/foundations/agentic-ai"
+        },
+        {
+          "type": "foundation",
+          "id": "ai-evaluations",
+          "reason": "Assess whether reported improvements translate into reliable banking performance.",
+          "title": "AI Evaluations",
+          "url": "/foundations/ai-evaluations"
+        }
+      ]
+    },
+    {
+      "id": "bank-ai-transformation",
+      "title": "How banks put AI into practice",
+      "track": "transformation",
+      "status": "published",
+      "publishedAt": "2026-11-29",
+      "summary": "Connect partnerships, operating models and deployment economics, testing whether transformation claims are supported by evidence of sustained outcomes.",
+      "relatedContent": [
+        {
+          "type": "foundation",
+          "id": "ai-transformation-leadership",
+          "reason": "Connect deployment evidence to leadership and operating-model choices.",
+          "title": "AI Transformation Leadership",
+          "url": "/foundations/ai-transformation-leadership"
+        },
+        {
+          "type": "programme",
+          "id": "decision-assurance",
+          "reason": "Explore assurance as a shared capability for scaling AI.",
+          "title": "Decision assurance",
+          "url": "/use-case-studio/value-map/decision-assurance"
+        }
+      ]
+    }
+  ],
+  "developments": [
+    {
+      "id": "development-2026-11-23-first-financial-ai-leadership",
+      "title": "First Financial puts AI and CRM under a new senior leadership role",
+      "summary": "First Financial announced Frank Gioia as Chief Digital and Innovation Officer, responsible for enterprise AI, digital transformation and CRM.",
+      "status": "published",
+      "publishedAt": "2026-11-29",
+      "eventDate": "2026-11-23",
+      "sourcePublishedAt": "2026-11-23",
+      "verifiedAt": "2026-11-29",
+      "eventStage": "announcement",
+      "regions": [
+        "north-america"
+      ],
+      "storylineIds": [
+        "bank-ai-transformation",
+        "relationship-intelligence"
+      ],
+      "claims": [
+        {
+          "kind": "company-claim",
+          "text": "The bank announced the new role and said Gioia would oversee its AI and customer relationship management strategy.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "A named executive remit brings AI and relationship systems into one leadership mandate.",
+      "bankingImplication": "Analysis: business banks should connect AI ownership to a customer workflow and an accountable operational sponsor.",
+      "uncertainty": "The release names no new model, deployment scale or measured benefit. It is dated 23 November at 16:05 ET, equivalent to 24 November at 04:05 Jakarta; the event retains the original announcement date.",
+      "recommendation": "Map responsibility for one RM workflow across business, data, technology and risk before choosing an AI product.",
+      "sources": [
+        {
+          "title": "First Financial announces promotion of Frank Gioia to Chief Digital and Innovation Officer",
+          "publisher": "First Financial Bankshares via PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/first-financial-announces-promotion-of-frank-gioia-to-chief-digital-and-innovation-officer-302948485.html",
+          "publishedAt": "2026-11-23",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "foundation",
+          "id": "ai-transformation-leadership",
+          "reason": "Examine accountable leadership for a banking AI programme.",
+          "title": "AI Transformation Leadership",
+          "url": "/foundations/ai-transformation-leadership"
+        },
+        {
+          "type": "use-case",
+          "id": "rm-meeting-preparation-copilot",
+          "reason": "Use an RM preparation workflow to make executive ownership concrete.",
+          "title": "RM Meeting Preparation Copilot",
+          "url": "/use-case-studio/rm-meeting-preparation-copilot"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-11-24-danamon-aigl-agents",
+      "title": "Danamon and AIGL scope agents for collections and telesales",
+      "summary": "Danamon disclosed an AI partnership memorandum with Advance Intelligence Group, initially exploring agents for collections and telesales.",
+      "status": "published",
+      "publishedAt": "2026-11-29",
+      "eventDate": "2026-11-24",
+      "sourcePublishedAt": "2026-11-24",
+      "verifiedAt": "2026-11-29",
+      "eventStage": "announcement",
+      "regions": [
+        "asia-pacific"
+      ],
+      "storylineIds": [
+        "bank-ai-transformation",
+        "relationship-intelligence",
+        "ai-credit-decisions"
+      ],
+      "claims": [
+        {
+          "kind": "company-claim",
+          "text": "The signed memorandum identifies collections and telesales as the initial areas to explore.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "The partnership defines two operational starting points rather than an unspecified bank-wide agent rollout.",
+      "bankingImplication": "Analysis: collections and sales require separate outcome measures, customer safeguards and escalation policies.",
+      "uncertainty": "An MoU is not evidence of production use, improved recoveries or compliant customer outcomes.",
+      "recommendation": "For a bounded pilot, define permission limits, handoff rules and an outcome metric before measuring agent efficiency.",
+      "sources": [
+        {
+          "title": "Danamon and Advance Intelligence Group Sign Strategic AI Partnership",
+          "publisher": "Bank Danamon",
+          "url": "https://www.danamon.co.id/en/news/2026/11/24/Danamon-dan-Advance-Intelligence-Group-Menandatangani-Kemitraan-Strategis-di-Bidang-AI",
+          "publishedAt": "2026-11-24",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "foundation",
+          "id": "human-in-the-loop",
+          "reason": "Define where agents must hand control back to staff.",
+          "title": "Human-in-the-Loop Systems",
+          "url": "/foundations/human-in-the-loop"
+        },
+        {
+          "type": "programme",
+          "id": "relationship-intelligence",
+          "reason": "Connect sales assistance to a governed relationship workflow.",
+          "title": "Relationship intelligence platform (RM + AI-native CRM)",
+          "url": "/use-case-studio/value-map/relationship-intelligence"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-11-25-pine-labs-merchant-agents",
+      "title": "Pine Labs brings data queries and marketing agents into merchant workflows",
+      "summary": "Pine Labs announced Guide for merchant data questions and Marketer Agent for advertising workflows inside Pine Labs One.",
+      "status": "published",
+      "publishedAt": "2026-11-29",
+      "eventDate": "2026-11-25",
+      "sourcePublishedAt": "2026-11-25",
+      "verifiedAt": "2026-11-29",
+      "eventStage": "announcement",
+      "regions": [
+        "asia-pacific"
+      ],
+      "storylineIds": [
+        "relationship-intelligence",
+        "intelligent-banking-operations",
+        "banking-ai-capabilities"
+      ],
+      "claims": [
+        {
+          "kind": "company-claim",
+          "text": "Pine Labs says merchants can query operational data and must approve advertising campaigns before spending is committed.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "A payments provider is extending from transaction acceptance into merchant decision support.",
+      "bankingImplication": "Analysis: business banks can test cash-flow assistance around everyday merchant tasks instead of adding a disconnected chatbot.",
+      "uncertainty": "Availability and business impact are company claims; the release does not establish independently measured uplift.",
+      "recommendation": "Prototype one read-only merchant question with traceable sales and settlement data, then test an approval-gated action.",
+      "sources": [
+        {
+          "title": "Pine Labs extends Agentic Org platform with Guide and Marketer Agent for India’s SMBs",
+          "publisher": "Pine Labs",
+          "url": "https://www.pinelabs.com/media-analyst/pine-labs-extends-agentic-org-platform-with-guide-and-marketer-agent-for-indias-smbs",
+          "publishedAt": "2026-11-25",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "use-case",
+          "id": "sme-conversational-banking-assistant",
+          "reason": "Explore the conversational banking workflow suggested by merchant data queries.",
+          "title": "SME Conversational Banking Assistant",
+          "url": "/use-case-studio/sme-conversational-banking-assistant"
+        },
+        {
+          "type": "use-case",
+          "id": "sme-cash-flow-forecaster",
+          "reason": "Connect operational merchant data to a cash-flow decision.",
+          "title": "SME Cash Flow Forecaster",
+          "url": "/use-case-studio/sme-cash-flow-forecaster"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-11-25-rabobank-ncino-business-lending",
+      "title": "nCino describes a unified business-lending platform for Rabobank",
+      "summary": "nCino announced a single loan-origination platform for Rabobank, with differentiated lending journeys and embedded AI controls.",
+      "status": "published",
+      "publishedAt": "2026-11-29",
+      "eventDate": "2026-11-25",
+      "sourcePublishedAt": "2026-11-25",
+      "verifiedAt": "2026-11-29",
+      "eventStage": "announcement",
+      "regions": [
+        "europe"
+      ],
+      "storylineIds": [
+        "ai-credit-decisions",
+        "bank-ai-transformation"
+      ],
+      "claims": [
+        {
+          "kind": "company-claim",
+          "text": "nCino says the platform will combine automated and tailored lending journeys while retaining human decision control.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "The announcement connects lending simplification with room for relationship managers to handle complex client needs.",
+      "bankingImplication": "Analysis: reducing handoffs and incomplete applications is a practical starting point before expanding automated credit judgement.",
+      "uncertainty": "The announcement is forward-looking. No realised turnaround-time, credit-loss or productivity improvement is established.",
+      "recommendation": "Baseline application rework and elapsed time, then pilot assistance on a single segment without changing credit authority.",
+      "sources": [
+        {
+          "title": "nCino Offers Lending Platform to Rabobank",
+          "publisher": "nCino investor relations",
+          "url": "https://investor.ncino.com/news-releases/news-release-details/ncino-offers-lending-platform-rabobank",
+          "publishedAt": "2026-11-25",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "use-case",
+          "id": "loan-application-completeness-checker",
+          "reason": "Test an earlier, measurable improvement in the lending journey.",
+          "title": "Loan Application Completeness Checker",
+          "url": "/use-case-studio/loan-application-completeness-checker"
+        },
+        {
+          "type": "use-case",
+          "id": "credit-memo-drafting-assistant",
+          "reason": "Explore evidence-grounded assistance while preserving approval authority.",
+          "title": "Credit Memo Drafting Assistant",
+          "url": "/use-case-studio/credit-memo-drafting-assistant"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-11-25-cashfree-agent-approval-controls",
+      "title": "Cashfree distinguishes task budgets from per-payment approval",
+      "summary": "Cashfree published guidance separating delegated wallet permissions from checkout flows that still require customer authentication.",
+      "status": "published",
+      "publishedAt": "2026-11-29",
+      "eventDate": "2026-11-25",
+      "sourcePublishedAt": "2026-11-25",
+      "verifiedAt": "2026-11-29",
+      "eventStage": "research",
+      "regions": [
+        "asia-pacific"
+      ],
+      "storylineIds": [
+        "trust-and-ai-controls",
+        "intelligent-banking-operations",
+        "banking-ai-capabilities"
+      ],
+      "claims": [
+        {
+          "kind": "company-claim",
+          "text": "Cashfree describes task budgets, permission duration and revocation for its invite-only wallet beta, separately from per-payment checkout approval.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "The guidance makes approval models explicit instead of treating all agent-assisted payments as equally autonomous.",
+      "bankingImplication": "Analysis: a business payment assistant needs enforceable authority and revocation checks outside its language-model prompt.",
+      "uncertainty": "This is vendor guidance, not a regulatory exemption, security certification or evidence that agents can make unrestricted payments.",
+      "recommendation": "Test permitted, denied, expired and revoked instructions using synthetic payments before a live pilot.",
+      "sources": [
+        {
+          "title": "AI Payment Agent Guardrails: How to Control Spending and Approvals",
+          "publisher": "Cashfree Payments",
+          "url": "https://www.cashfree.com/blog/ai-payment-agent-guardrails/",
+          "publishedAt": "2026-11-25",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "foundation",
+          "id": "ai-governance",
+          "reason": "Translate delegated payment authority into explicit controls.",
+          "title": "AI Governance",
+          "url": "/foundations/ai-governance"
+        },
+        {
+          "type": "use-case",
+          "id": "ai-decision-audit-trail",
+          "reason": "Keep evidence of who authorised each agent action.",
+          "title": "AI Decision Audit Trail",
+          "url": "/use-case-studio/ai-decision-audit-trail"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-11-26-boe-frontier-ai-resilience",
+      "title": "Bank of England puts frontier-AI resilience on the financial-stability agenda",
+      "summary": "The Bank of England’s November report examines AI-enabled cyber risks, agent oversight and common technology dependencies.",
+      "status": "published",
+      "publishedAt": "2026-11-29",
+      "eventDate": "2026-11-26",
+      "sourcePublishedAt": "2026-11-26",
+      "verifiedAt": "2026-11-29",
+      "eventStage": "regulation",
+      "regions": [
+        "europe",
+        "global"
+      ],
+      "storylineIds": [
+        "trust-and-ai-controls",
+        "banking-ai-capabilities",
+        "bank-ai-transformation"
+      ],
+      "claims": [
+        {
+          "kind": "verified-fact",
+          "text": "The report calls attention to access controls, monitoring, accountability and testing as agent capabilities increase.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "AI risk is considered across institutions and shared providers, alongside firm-level model controls.",
+      "bankingImplication": "Analysis: a bank’s agent inventory should connect permissions and business services to shared-provider failure scenarios.",
+      "uncertainty": "A financial-stability report is not a new standalone AI law. Consultation and testing programmes must not be described as binding requirements already in force.",
+      "recommendation": "Review one agent workflow for least privilege, incident response and provider dependency; involve technology risk and service owners.",
+      "sources": [
+        {
+          "title": "Financial Stability Report — November 2026",
+          "publisher": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+          "publishedAt": "2026-11-26",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "foundation",
+          "id": "ai-evaluations",
+          "reason": "Test control effectiveness rather than relying on capability claims.",
+          "title": "AI Evaluations",
+          "url": "/foundations/ai-evaluations"
+        },
+        {
+          "type": "use-case",
+          "id": "ai-decision-audit-trail",
+          "reason": "Connect agent oversight to an inspectable decision record.",
+          "title": "AI Decision Audit Trail",
+          "url": "/use-case-studio/ai-decision-audit-trail"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-11-26-fab-first-conversational-banking",
+      "title": "FAB launches a conversational banking app for UAE customers",
+      "summary": "FAB announced FAB First, combining conversational transfers and payments with personal financial insights.",
+      "status": "published",
+      "publishedAt": "2026-11-29",
+      "eventDate": "2026-11-26",
+      "sourcePublishedAt": "2026-11-26",
+      "verifiedAt": "2026-11-29",
+      "eventStage": "announcement",
+      "regions": [
+        "middle-east"
+      ],
+      "storylineIds": [
+        "relationship-intelligence",
+        "intelligent-banking-operations"
+      ],
+      "claims": [
+        {
+          "kind": "company-claim",
+          "text": "The bank’s release describes chat-based payments and financial insights in an app available to UAE customers.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "Conversational interaction is positioned inside the banking service rather than as a separate information tool.",
+      "bankingImplication": "Analysis: the relevant business-banking hypothesis is a controlled conversation-to-action journey with clear payment authority.",
+      "uncertainty": "The announcement concerns personal banking. It does not demonstrate business-account support, autonomous treasury or measured commercial-banking results.",
+      "recommendation": "Test a business cash-flow enquiry before adding payment actions; preserve existing signer and approval requirements.",
+      "sources": [
+        {
+          "title": "FAB launches FAB First, shaping the future of AI-native banking",
+          "publisher": "First Abu Dhabi Bank press release via ZAWYA",
+          "url": "https://www.zawya.com/en/press-release/companies-news/fab-launches-fab-first-shaping-the-future-of-ai-native-banking-2559405",
+          "publishedAt": "2026-11-26",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "use-case",
+          "id": "sme-conversational-banking-assistant",
+          "reason": "Explore the business-banking adaptation, without implying FAB has implemented this site use case.",
+          "title": "SME Conversational Banking Assistant",
+          "url": "/use-case-studio/sme-conversational-banking-assistant"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-11-27-afis-mobile-money-credit-context",
+      "title": "AFIS reports how bank leaders connect mobile-money data with lending",
+      "summary": "AFIS published a panel account linking mobile-money data, AI-assisted credit scoring and bank–fintech collaboration.",
+      "status": "published",
+      "publishedAt": "2026-11-29",
+      "eventDate": "2026-11-27",
+      "sourcePublishedAt": "2026-11-27",
+      "verifiedAt": "2026-11-29",
+      "eventStage": "research",
+      "regions": [
+        "africa"
+      ],
+      "storylineIds": [
+        "ai-credit-decisions",
+        "bank-ai-transformation"
+      ],
+      "claims": [
+        {
+          "kind": "company-claim",
+          "text": "AFIS attributes to Ecobank’s CEO the view that telco data can support AI-driven credit scoring and complementary bank–fintech services.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "The published discussion frames data access and balance-sheet partnerships as complements, not just competitive threats.",
+      "bankingImplication": "Analysis: data permissions, repayment evidence and partnership economics should be evaluated together in an SME lending hypothesis.",
+      "uncertainty": "27 November is the article date, not a verified date for the panel or a new model deployment. No causal lending-performance improvement is demonstrated.",
+      "recommendation": "Evaluate a consented cash-flow-data partnership against data quality, capital allocation and fair-treatment controls.",
+      "sources": [
+        {
+          "title": "Banks making more in the mobile-money age: how are they withstanding the fintech surge?",
+          "publisher": "African Financial Summit",
+          "url": "https://www.afis.africa/en/banks-making-more-in-m-pesa-mobile-money-age-how-are-they-withstanding-the-fintech-surge/",
+          "publishedAt": "2026-11-27",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "use-case",
+          "id": "thin-file-cash-flow-underwriting",
+          "reason": "Connect the discussion to an evidence-based thin-file lending workflow.",
+          "title": "Thin File Cash Flow Underwriting",
+          "url": "/use-case-studio/thin-file-cash-flow-underwriting"
+        },
+        {
+          "type": "programme",
+          "id": "embedded-finance-insights",
+          "reason": "Explore the role of a bank–platform data partnership.",
+          "title": "Embedded finance and insight monetisation",
+          "url": "/use-case-studio/value-map/embedded-finance-insights"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-11-27-truelayer-agentic-pay-by-bank",
+      "title": "TrueLayer announces a bank-mandated agent-payment pilot",
+      "summary": "Late discovery: TrueLayer's 27 November announcement describes a Papa Johns pilot using bank-enforced payment mandates.",
+      "status": "published",
+      "eventDate": "2026-11-27",
+      "sourcePublishedAt": "2026-11-27",
+      "verifiedAt": "2026-11-30",
+      "eventStage": "announcement",
+      "regions": [
+        "europe"
+      ],
+      "storylineIds": [
+        "intelligent-banking-operations",
+        "trust-and-ai-controls",
+        "banking-ai-capabilities"
+      ],
+      "claims": [
+        {
+          "kind": "company-claim",
+          "text": "TrueLayer reports a Papa Johns agent-payment pilot with Lloyds and NatWest APIs, bank-app authorisation, spending limits and revocable mandates.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "The announcement adds a retailer pilot to earlier payment-control guidance. Findings were shown on 26 November; the payment date is unspecified. The event date records the 27 November announcement, not a Sunday transaction.",
+      "bankingImplication": "Analysis: an SME payment assistant should separate model instructions from enforceable account authority.",
+      "uncertainty": "Vendor-reported pilot; no independent outcome evaluation or established SME availability. Sandbox participation is not blanket regulatory approval.",
+      "recommendation": "Proposal: test denial, revocation and disputed-intent handling with synthetic transactions before considering a business-payment pilot.",
+      "sources": [
+        {
+          "title": "Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment",
+          "publisher": "TrueLayer",
+          "url": "https://truelayer.com/newsroom/announcements/papa-johns-truelayer-agentic-pay-by-bank/",
+          "publishedAt": "2026-11-27",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "use-case",
+          "id": "ai-decision-audit-trail",
+          "reason": "Explore how an authorised agent action could retain a reviewable decision record; this is editorial context, not a reported implementation.",
+          "title": "AI Decision Audit Trail",
+          "url": "/use-case-studio/ai-decision-audit-trail"
+        },
+        {
+          "type": "foundation",
+          "id": "agentic-ai",
+          "reason": "Understand the distinction between an agent choosing an action and a bank authorising it.",
+          "title": "AI Agents & Agentic AI",
+          "url": "/foundations/agentic-ai"
+        },
+        {
+          "type": "programme",
+          "id": "decision-assurance",
+          "reason": "Frame a proposed payment experiment around evidence and accountable controls.",
+          "title": "Decision assurance",
+          "url": "/use-case-studio/value-map/decision-assurance"
+        }
+      ],
+      "publishedAt": "2026-12-03",
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-11-25-sarb-ai-financial-operational-risks",
+      "title": "SARB separates AI valuation risk from operational disruption",
+      "summary": "Late discovery: South Africa's 25 November Financial Stability Review examines financial-market exposure and AI-related operational risk separately.",
+      "status": "published",
+      "eventDate": "2026-11-25",
+      "sourcePublishedAt": "2026-11-25",
+      "verifiedAt": "2026-11-30",
+      "eventStage": "research",
+      "regions": [
+        "africa"
+      ],
+      "storylineIds": [
+        "trust-and-ai-controls",
+        "bank-ai-transformation",
+        "ai-credit-decisions"
+      ],
+      "claims": [
+        {
+          "kind": "verified-fact",
+          "text": "SARB published its second 2026 Financial Stability Review on 25 November. Its AI discussion distinguishes asset-valuation and operational channels; it judges the operational channel more material for South Africa.",
+          "sourceIndexes": [
+            0,
+            1
+          ]
+        }
+      ],
+      "whatChanged": "This adds a South African supervisory assessment to the storyline's existing Bank of England resilience context. It is an earlier publication discovered during Sunday monitoring, not a new Sunday rule.",
+      "bankingImplication": "Analysis: business-banking risk reviews should distinguish borrower exposure to AI investment from failures in the bank's own AI and technology supply chain.",
+      "uncertainty": "A financial-stability assessment is not a new binding AI rule or a prediction that a particular bank will suffer losses.",
+      "recommendation": "Proposal: review concentrated supplier dependencies alongside an AI-sensitive borrower watchlist.",
+      "sources": [
+        {
+          "title": "Second Edition 2026 Financial Stability Review — dated release",
+          "publisher": "South African Reserve Bank",
+          "url": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/reviews/finstab-review/2026/second-edition",
+          "publishedAt": "2026-11-25",
+          "type": "primary",
+          "urlStatus": "verified"
+        },
+        {
+          "title": "Financial Stability Review, November 2026 — pages 11–13",
+          "publisher": "South African Reserve Bank",
+          "url": "https://www.resbank.co.za/content/dam/sarb/publications/reviews/finstab-review/2026/second-edition/fsr-nov-2026.pdf",
+          "publishedAt": "2026-11-25",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "use-case",
+          "id": "early-warning-signal-engine",
+          "reason": "Explore portfolio monitoring for a proposed AI-exposure watchlist; this does not assert that SARB deployed this prototype.",
+          "title": "Early Warning Signal Engine",
+          "url": "/use-case-studio/early-warning-signal-engine"
+        },
+        {
+          "type": "foundation",
+          "id": "ai-governance",
+          "reason": "Connect operational risk analysis to accountable AI controls.",
+          "title": "AI Governance",
+          "url": "/foundations/ai-governance"
+        },
+        {
+          "type": "programme",
+          "id": "decision-assurance",
+          "reason": "Consider evidence requirements for resilient bank AI adoption.",
+          "title": "Decision assurance",
+          "url": "/use-case-studio/value-map/decision-assurance"
+        }
+      ],
+      "publishedAt": "2026-12-03",
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-11-30-nab-credit-ai-outcomes",
+      "title": "NAB reports credit-memo productivity and distinguishes its next target",
+      "summary": "NAB's 30 November investor briefing reports AI use by 1,000 bankers in credit assessment and a 20% improvement in memo preparation time.",
+      "status": "published",
+      "eventDate": "2026-11-30",
+      "sourcePublishedAt": "2026-11-30",
+      "verifiedAt": "2026-12-01",
+      "eventStage": "measured-outcome",
+      "regions": [
+        "asia-pacific"
+      ],
+      "storylineIds": [
+        "ai-credit-decisions",
+        "bank-ai-transformation",
+        "relationship-intelligence"
+      ],
+      "claims": [
+        {
+          "kind": "company-claim",
+          "text": "NAB reports 1,000 bankers using AI in credit assessment and 20% faster credit-memo preparation. The same slide separately labels an 80% improvement as a target.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "The dated briefing adds bank-reported workflow results and an explicit achieved-versus-target distinction to the credit storyline.",
+      "bankingImplication": "Analysis: business-lending pilots need baselines for individual preparation steps and measures of the complete approval journey.",
+      "uncertainty": "Reported by the bank, not independently audited here. Preparation speed does not establish loan approval speed, credit quality or realised financial returns.",
+      "recommendation": "Proposal: benchmark a credit-memo pilot against analyst time, rework and review quality before adopting another bank's productivity target.",
+      "sources": [
+        {
+          "title": "AI @ NAB investor briefing — 30 November 2026, slide 8",
+          "publisher": "National Australia Bank",
+          "url": "https://www.nab.com.au/content/dam/nab/documents/reports/corporate/digital-data-and-ai-investor-briefing.pdf",
+          "publishedAt": "2026-11-30",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "use-case",
+          "id": "credit-memo-drafting-assistant",
+          "reason": "Compare the reported preparation step with an existing drafting workflow; this does not assert that NAB uses the site's prototype.",
+          "title": "Credit Memo Drafting Assistant",
+          "url": "/use-case-studio/credit-memo-drafting-assistant"
+        },
+        {
+          "type": "foundation",
+          "id": "ai-evaluations",
+          "reason": "Distinguish a productivity target from measured performance and review quality.",
+          "title": "AI Evaluations",
+          "url": "/foundations/ai-evaluations"
+        },
+        {
+          "type": "programme",
+          "id": "credit-council",
+          "reason": "Place memo preparation inside a broader reviewed credit decision process.",
+          "title": "Credit decisioning and Credit Council",
+          "url": "/use-case-studio/value-map/credit-council"
+        }
+      ],
+      "publishedAt": "2026-12-03",
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-11-30-rba-ai-operational-resilience",
+      "title": "RBA links AI adoption and shared-provider outages to financial stability",
+      "summary": "Clare Noone's 30 November RBA speech examines how AI-related threats and operational dependencies can amplify disruption across financial institutions.",
+      "status": "published",
+      "eventDate": "2026-11-30",
+      "sourcePublishedAt": "2026-11-30",
+      "verifiedAt": "2026-12-01",
+      "eventStage": "research",
+      "regions": [
+        "asia-pacific"
+      ],
+      "storylineIds": [
+        "trust-and-ai-controls",
+        "bank-ai-transformation",
+        "intelligent-banking-operations"
+      ],
+      "claims": [
+        {
+          "kind": "verified-fact",
+          "text": "The RBA speech discusses AI-enabled attacks, unintended agent behaviour, model concentration and common-provider dependencies as operational-risk concerns.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "The Australian speech adds a distinct central-bank assessment to the existing Bank of England resilience context, connecting institution-level incidents with wider financial stress.",
+      "bankingImplication": "Analysis: an AI rollout review should include the bank's dependencies and capacity to continue essential business services during provider failures.",
+      "uncertainty": "A speech and risk assessment, not a newly enacted AI rule or a claim that every outage was caused by AI.",
+      "recommendation": "Proposal: exercise a shared model/cloud-provider outage alongside a business-payment disruption and document escalation and fallback ownership.",
+      "sources": [
+        {
+          "title": "Operational Risk and Financial Stability — Clare Noone, 30 November 2026",
+          "publisher": "Reserve Bank of Australia",
+          "url": "https://www.rba.gov.au/speeches/2026/sp-so-2026-11-30.html",
+          "publishedAt": "2026-11-30",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "foundation",
+          "id": "ai-governance",
+          "reason": "Connect operational dependencies and escalation to responsible AI governance.",
+          "title": "AI Governance",
+          "url": "/foundations/ai-governance"
+        },
+        {
+          "type": "use-case",
+          "id": "ai-decision-audit-trail",
+          "reason": "Consider evidence needed to reconstruct agent actions and failures; this is an editorial link, not a reported RBA implementation.",
+          "title": "AI Decision Audit Trail",
+          "url": "/use-case-studio/ai-decision-audit-trail"
+        },
+        {
+          "type": "programme",
+          "id": "decision-assurance",
+          "reason": "Frame resilience testing as part of deployment assurance.",
+          "title": "Decision assurance",
+          "url": "/use-case-studio/value-map/decision-assurance"
+        }
+      ],
+      "publishedAt": "2026-12-03",
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-11-30-treasury-fraud-intake-review",
+      "title": "Treasury's Fraud.gov notice describes AI-assisted intake with review steps",
+      "summary": "A 30 November US Treasury information-collection notice describes AI-assisted field population and routing suggestions, with submitter editing and staff quality control.",
+      "status": "published",
+      "eventDate": "2026-11-30",
+      "sourcePublishedAt": "2026-11-30",
+      "verifiedAt": "2026-12-01",
+      "eventStage": "announcement",
+      "regions": [
+        "north-america"
+      ],
+      "storylineIds": [
+        "trust-and-ai-controls",
+        "intelligent-banking-operations"
+      ],
+      "claims": [
+        {
+          "kind": "verified-fact",
+          "text": "The Federal Register notice is dated 30 November, requests comments by 30 December and concerns an extension of a currently approved information collection.",
+          "sourceIndexes": [
+            0
+          ]
+        },
+        {
+          "kind": "proposal",
+          "text": "Its described workflow uses AI for structured fields and suggested routing; respondents can edit before submission and Treasury staff apply review and quality control before referral.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "The newly published notice provides a concrete government fraud-intake workflow for comparison with banking triage. The event date is notice publication, not an asserted first deployment date.",
+      "bankingImplication": "Analysis: a bank can explore separating AI extraction and routing suggestions from accountable case disposition.",
+      "uncertainty": "This is not a bank regulation, an AML deployment or an effectiveness evaluation. The workflow concerns public reports of federal-program misconduct, not SME customer cases.",
+      "recommendation": "Proposal: test a fraud-intake assistant with synthetic narratives, preserving original submissions, editable fields and human referral decisions.",
+      "sources": [
+        {
+          "title": "Fraud.gov Tip Intake and Referral Form — Federal Register notice 2026-24266",
+          "publisher": "US Department of the Treasury / Federal Register",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24266.pdf",
+          "publishedAt": "2026-11-30",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "use-case",
+          "id": "aml-alert-triage-assistant",
+          "reason": "Compare review boundaries in a triage workflow; the Treasury notice does not validate an AML product or the site's prototype.",
+          "title": "Aml Alert Triage Assistant",
+          "url": "/use-case-studio/aml-alert-triage-assistant"
+        },
+        {
+          "type": "use-case",
+          "id": "ai-decision-audit-trail",
+          "reason": "Explore recording original input, suggested fields and reviewer decisions.",
+          "title": "AI Decision Audit Trail",
+          "url": "/use-case-studio/ai-decision-audit-trail"
+        },
+        {
+          "type": "foundation",
+          "id": "ai-governance",
+          "reason": "Keep responsibility for consequential referrals explicit.",
+          "title": "AI Governance",
+          "url": "/foundations/ai-governance"
+        }
+      ],
+      "publishedAt": "2026-12-03",
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-12-01-mufg-aws-operations-architecture",
+      "title": "MUFG and AWS connect banking agents with operational knowledge",
+      "summary": "AWS describes MUFG's transaction-banking agent architecture and planned commercial-customer contact-centre rollout.",
+      "status": "published",
+      "eventDate": "2026-12-01",
+      "sourcePublishedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
+      "eventStage": "announcement",
+      "regions": [
+        "asia-pacific"
+      ],
+      "storylineIds": [
+        "intelligent-banking-operations",
+        "banking-ai-capabilities",
+        "bank-ai-transformation"
+      ],
+      "claims": [
+        {
+          "kind": "company-claim",
+          "text": "AWS says MUFG Bank has built an agent architecture using Bedrock, Neptune and Strands Agents to extract business flows from transaction-banking documentation.",
+          "sourceIndexes": [
+            0
+          ]
+        },
+        {
+          "kind": "proposal",
+          "text": "MUFG plans phased Amazon Connect Customer deployment, starting with commercial customers; this is not evidence of completed rollout.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "The December announcement adds a specific operations architecture to the transformation storyline.",
+      "bankingImplication": "Analysis: process semantics and documented authority are prerequisites for safe operational agents.",
+      "uncertainty": "The release does not independently establish realised efficiency gains or worldwide deployment.",
+      "recommendation": "Test one transaction workflow against documented responsibilities and exceptions before expanding agent permissions.",
+      "sources": [
+        {
+          "title": "MUFG Works with AWS to Drive Transformation Toward an AI-Native Financial Group",
+          "publisher": "Amazon Web Services",
+          "url": "https://press.aboutamazon.com/aws/2026/12/mufg-works-with-aws-to-drive-transformation-toward-an-ai-native-financial-group-where-all-employees-use-ai-to-accelerate-generative-ai-adoption",
+          "publishedAt": "2026-12-01",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "use-case",
+          "id": "business-banking-ontology-annotation-layer",
+          "reason": "Provides learning context for modelling banking concepts and workflow meaning; not evidence of MUFG using this prototype.",
+          "title": "Business Banking Ontology Annotation Layer",
+          "url": "/use-case-studio/business-banking-ontology-annotation-layer"
+        },
+        {
+          "type": "programme",
+          "id": "document-intelligence",
+          "reason": "Connects operational documentation with evidence extraction and review.",
+          "title": "Document intelligence",
+          "url": "/use-case-studio/value-map/document-intelligence"
+        },
+        {
+          "type": "foundation",
+          "id": "agentic-ai",
+          "reason": "Explains bounded tool use and human oversight for operational agents.",
+          "title": "AI Agents & Agentic AI",
+          "url": "/foundations/agentic-ai"
+        }
+      ],
+      "publishedAt": "2026-12-03",
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-12-01-lama-finastra-closing",
+      "title": "Lama AI and Finastra join origination to closing documentation",
+      "summary": "The vendors announce a connection from approved loans to LaserPro cloud documentation for community and regional banks.",
+      "status": "published",
+      "eventDate": "2026-12-01",
+      "sourcePublishedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
+      "eventStage": "announcement",
+      "regions": [
+        "north-america"
+      ],
+      "storylineIds": [
+        "ai-credit-decisions",
+        "intelligent-banking-operations"
+      ],
+      "claims": [
+        {
+          "kind": "company-claim",
+          "text": "Finastra says the Lama AI integration transfers approved loans into LaserPro cloud for documentation and is available to mutual customers through approved channels.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "The December announcement extends the lending storyline beyond underwriting preparation into closing-system handoffs.",
+      "bankingImplication": "Analysis: approval-to-document reconciliation may be as important as faster drafting for business borrowers.",
+      "uncertainty": "Availability is vendor-reported; independent bank outcomes, error rates and end-to-end funding gains are not established here.",
+      "recommendation": "Evaluate approved-term mapping, exception handling and reviewer sign-off before adopting the integration.",
+      "sources": [
+        {
+          "title": "Lama AI partners with Finastra to bring AI-assisted lending from application through closing",
+          "publisher": "Finastra",
+          "url": "https://www.finastra.com/press-media/lama-ai-partners-finastra-bring-ai-assisted-lending-application-through-closing",
+          "publishedAt": "2026-12-01",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "use-case",
+          "id": "credit-memo-drafting-assistant",
+          "reason": "Offers a starting point for testing how approved credit terms survive downstream document generation.",
+          "title": "Credit Memo Drafting Assistant",
+          "url": "/use-case-studio/credit-memo-drafting-assistant"
+        },
+        {
+          "type": "programme",
+          "id": "credit-council",
+          "reason": "Connects credit approval evidence with governed operational handoffs.",
+          "title": "Credit decisioning and Credit Council",
+          "url": "/use-case-studio/value-map/credit-council"
+        },
+        {
+          "type": "foundation",
+          "id": "ai-evaluations",
+          "reason": "Supports testing field accuracy and exceptions rather than assuming faster documents imply better credit outcomes.",
+          "title": "AI Evaluations",
+          "url": "/foundations/ai-evaluations"
+        }
+      ],
+      "publishedAt": "2026-12-03",
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-12-01-fraudfense-shared-intelligence",
+      "title": "FrauDfense updates the case for shared fraud intelligence",
+      "summary": "Santander's December update presents sector information sharing as a response to AI-enabled fraud and social engineering.",
+      "status": "published",
+      "eventDate": "2026-12-01",
+      "sourcePublishedAt": "2026-12-01",
+      "verifiedAt": "2026-12-02",
+      "eventStage": "announcement",
+      "regions": [
+        "europe"
+      ],
+      "storylineIds": [
+        "trust-and-ai-controls"
+      ],
+      "claims": [
+        {
+          "kind": "company-claim",
+          "text": "Santander reports FrauDfense Check participation by Ibercaja beyond founding banks Santander, BBVA and CaixaBank. European information exchange through FRIDA remains an objective.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "December's sector update follows the service's June launch; it is not a new AI-model deployment.",
+      "bankingImplication": "Analysis: cross-bank evidence sharing may complement internal fraud models for business payments and onboarding.",
+      "uncertainty": "Reported fraud-prevention benefits are company claims and cannot be attributed to AI from this release.",
+      "recommendation": "Assess lawful data scope, provenance, dispute handling and false positives before proposing a sharing pilot.",
+      "sources": [
+        {
+          "title": "Banco Santander, BBVA y CaixaBank reúnen al sector para unir fuerzas frente a los nuevos retos del crimen financiero",
+          "publisher": "Banco Santander",
+          "url": "https://www.santander.com/es/sala-de-comunicacion/notas-de-prensa/2026/12/banco-santander-bbva-y-caixabank-reunen-al-sector-para-unir-fuerzas-frente-a-los-nuevos-retos-del-crimen-financiero",
+          "publishedAt": "2026-12-01",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "programme",
+          "id": "financial-crime-intelligence",
+          "reason": "Provides context for combining shared signals with investigator review; no implementation equivalence is claimed.",
+          "title": "Financial crime intelligence",
+          "url": "/use-case-studio/value-map/financial-crime-intelligence"
+        },
+        {
+          "type": "use-case",
+          "id": "ai-decision-audit-trail",
+          "reason": "Connects shared evidence with provenance and reviewable decisions.",
+          "title": "AI Decision Audit Trail",
+          "url": "/use-case-studio/ai-decision-audit-trail"
+        },
+        {
+          "type": "foundation",
+          "id": "ai-governance",
+          "reason": "Frames accountability and permissible evidence use in a multi-bank setting.",
+          "title": "AI Governance",
+          "url": "/foundations/ai-governance"
+        }
+      ],
+      "publishedAt": "2026-12-03",
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-12-02-abn-amro-taktile-policy-pilot",
+      "title": "ABN AMRO reports an SME credit-policy testing pilot",
+      "summary": "ABN AMRO and Taktile report faster policy testing on historical applications; production credit outcomes remain unproven.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "eventDate": "2026-12-02",
+      "sourcePublishedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
+      "eventStage": "pilot",
+      "regions": [
+        "europe"
+      ],
+      "storylineIds": [
+        "ai-credit-decisions",
+        "bank-ai-transformation"
+      ],
+      "claims": [
+        {
+          "kind": "company-claim",
+          "text": "ABN AMRO reports a 12-week Program Lending pilot translating 14 credit-policy standards into decision flows and testing against approximately 2,700 historical SME applications.",
+          "sourceIndexes": [
+            0,
+            1
+          ]
+        },
+        {
+          "kind": "company-claim",
+          "text": "The bank reports policy-testing time falling from six months to 24 hours and potential eligibility gains without additional defaults in the historical dataset. These are pilot and backtest claims, not live portfolio results.",
+          "sourceIndexes": [
+            0,
+            1
+          ]
+        },
+        {
+          "kind": "proposal",
+          "text": "The parties are assessing wider collaboration; implementation remains subject to the bank's risk, governance and approval processes.",
+          "sourceIndexes": [
+            0,
+            1
+          ]
+        }
+      ],
+      "whatChanged": "The December result adds policy-change testing to a credit storyline previously focused on memo productivity and origination-to-closing handoffs.",
+      "bankingImplication": "Analysis: a governed policy-testing environment could help credit teams compare growth and risk before changing production rules.",
+      "uncertainty": "No independent replication, out-of-time validation or realised default performance is established by these announcements. The pilot's completion date is not specified; eventDate records the results announcement.",
+      "recommendation": "Test policy proposals on a held-out period, examine segment-level errors and retain accountable credit approval before any production change.",
+      "sources": [
+        {
+          "title": "ABN AMRO werkt samen met Taktile om aanpassingen in kredietbeleid met AI te optimaliseren",
+          "publisher": "ABN AMRO",
+          "url": "https://www.abnamro.com/nl/nieuws/abn-amro-werkt-samen-met-taktile-om-aanpassingen-in-kredietbeleid-met-ai-te-optimaliseren",
+          "publishedAt": "2026-12-02",
+          "type": "primary",
+          "urlStatus": "verified"
+        },
+        {
+          "title": "ABN AMRO Partners With Taktile to Optimize and Accelerate Credit Policy Changes With AI",
+          "publisher": "Taktile",
+          "url": "https://taktile.com/newsroom/abn-amro-partners-with-taktile-to-optimize-and-accelerate-credit-policy-changes-with-ai",
+          "publishedAt": "2026-12-02",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "use-case",
+          "id": "credit-policy-navigator",
+          "reason": "Connects policy interpretation with testable rules; this learning prototype is not evidence of ABN AMRO's implementation.",
+          "title": "Credit Policy Navigator",
+          "url": "/use-case-studio/credit-policy-navigator"
+        },
+        {
+          "type": "programme",
+          "id": "credit-council",
+          "reason": "Frames accountable review of proposed credit-policy changes.",
+          "title": "Credit decisioning and Credit Council",
+          "url": "/use-case-studio/value-map/credit-council"
+        },
+        {
+          "type": "foundation",
+          "id": "ai-evaluations",
+          "reason": "Supports separating historical backtests from independent validation and live performance.",
+          "title": "AI Evaluations",
+          "url": "/foundations/ai-evaluations"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-12-01-sa-ai-governance-discussion",
+      "title": "South African authorities open discussion on financial-sector AI governance",
+      "summary": "Late discovery: a 1 December discussion paper invites sector input and explicitly creates no new regulatory requirements.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "eventDate": "2026-12-01",
+      "sourcePublishedAt": "2026-12-01",
+      "verifiedAt": "2026-12-03",
+      "eventStage": "regulation",
+      "regions": [
+        "africa"
+      ],
+      "storylineIds": [
+        "trust-and-ai-controls",
+        "banking-ai-capabilities"
+      ],
+      "claims": [
+        {
+          "kind": "verified-fact",
+          "text": "The FSCA, Prudential Authority and SARB published a financial-sector AI discussion paper on 1 December and invited responses by 26 February 2027.",
+          "sourceIndexes": [
+            0
+          ]
+        },
+        {
+          "kind": "verified-fact",
+          "text": "The release explicitly says the paper does not prescribe requirements, propose policy positions or set supervisory expectations. It invites discussion of matters including risk classification, proportionality and accountable governance.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "Late discovery during the 2 December review: this adds a formal discussion process to earlier SARB risk commentary; the original date is preserved.",
+      "bankingImplication": "Analysis: banks can prepare evidence on how governance scales with customer impact and use-case risk.",
+      "uncertainty": "This is a discussion exercise, not a final rule. The detailed paper attachment could not be retrieved; these claims rely on the opened regulator release.",
+      "recommendation": "Map accountable owners and use-case risk classifications, then decide whether to contribute evidence to the discussion.",
+      "sources": [
+        {
+          "title": "Financial sector Authorities consult on governance and regulatory considerations for artificial intelligence (AI) in the sector",
+          "publisher": "South African Reserve Bank",
+          "url": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/media-releases/2026/ai-discussion-paper-release",
+          "publishedAt": "2026-12-01",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "foundation",
+          "id": "ai-governance",
+          "reason": "Explains accountability and proportionate controls; the site module is learning context, not legal advice or a compliance assessment.",
+          "title": "AI Governance",
+          "url": "/foundations/ai-governance"
+        },
+        {
+          "type": "programme",
+          "id": "decision-assurance",
+          "reason": "Provides a framework for documenting evidence and responsibility around AI decisions.",
+          "title": "Decision assurance",
+          "url": "/use-case-studio/value-map/decision-assurance"
+        },
+        {
+          "type": "use-case",
+          "id": "ai-decision-audit-trail",
+          "reason": "Connects proposed governance discussions with reviewable decision provenance.",
+          "title": "AI Decision Audit Trail",
+          "url": "/use-case-studio/ai-decision-audit-trail"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-12-01-mastercard-krungthai-agent-payments",
+      "title": "Mastercard and Krungthai describe a PromptPay agent-payment proof of concept",
+      "summary": "Late discovery: the 1 December release explores account-based payments in agent-led commerce, with merchant acceptance implications.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "eventDate": "2026-12-01",
+      "sourcePublishedAt": "2026-12-01",
+      "verifiedAt": "2026-12-03",
+      "eventStage": "pilot",
+      "regions": [
+        "asia-pacific"
+      ],
+      "storylineIds": [
+        "intelligent-banking-operations",
+        "trust-and-ai-controls"
+      ],
+      "claims": [
+        {
+          "kind": "company-claim",
+          "text": "Mastercard's release describes work with Krungthai Bank on agentic commerce using bank-account payments. National ITMX identifies a proof-of-concept transaction via PromptPay Request to Pay.",
+          "sourceIndexes": [
+            0
+          ]
+        },
+        {
+          "kind": "proposal",
+          "text": "The release explores how existing account-based infrastructure may support AI-led purchases; it does not establish a general production service or corporate payment-authority model.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "Late discovery: a specific Thai payment-rail proof of concept extends the existing agent-payment storyline beyond prior mandate and budget-control examples.",
+      "bankingImplication": "Analysis: merchant banks should test whether agent identity, user intent and account authorization remain connected through acceptance and reconciliation.",
+      "uncertainty": "Consumer-commerce evidence does not establish business-account signing rights, production scale or dispute performance.",
+      "recommendation": "Explore a sandbox acceptance test with explicit consent, rejection and reconciliation cases before proposing a business-payments product.",
+      "sources": [
+        {
+          "title": "Mastercard and Krungthai Bank expand agentic commerce with bank account payments",
+          "publisher": "Mastercard Newsroom",
+          "url": "https://mastercardcontentexchange.com/news/ap/en/newsroom/press-releases/en/2026/mastercard-and-krungthai-bank-expand-agentic-commerce-with-bank-account-payments/",
+          "publishedAt": "2026-12-01",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "foundation",
+          "id": "agentic-ai",
+          "reason": "Explains agent tool permissions and bounded execution in a payment context.",
+          "title": "AI Agents & Agentic AI",
+          "url": "/foundations/agentic-ai"
+        },
+        {
+          "type": "foundation",
+          "id": "human-in-the-loop",
+          "reason": "Connects delegated activity with consent and escalation without claiming equivalent consumer and corporate mandates.",
+          "title": "Human-in-the-Loop Systems",
+          "url": "/foundations/human-in-the-loop"
+        },
+        {
+          "type": "use-case",
+          "id": "ai-decision-audit-trail",
+          "reason": "Provides learning context for tracing intent, authorization and resulting transactions; no bank use of this prototype is implied.",
+          "title": "AI Decision Audit Trail",
+          "url": "/use-case-studio/ai-decision-audit-trail"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-12-03-eba-ai-concentration-payments",
+      "title": "EBA highlights AI dependencies and the gap between payment pilots and use",
+      "summary": "The Innovation Trends Factsheet separates adoption stages and flags concentrated AI-provider dependencies.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "eventDate": "2026-12-03",
+      "sourcePublishedAt": "2026-12-03",
+      "verifiedAt": "2026-12-04",
+      "eventStage": "research",
+      "regions": [
+        "europe"
+      ],
+      "storylineIds": [
+        "banking-ai-capabilities",
+        "trust-and-ai-controls",
+        "intelligent-banking-operations"
+      ],
+      "claims": [
+        {
+          "kind": "verified-fact",
+          "text": "EBA's factsheet reports 14% of EU/EEA banks working on agentic payment solutions: 5% in use, 8% in pilots and 1% in development, citing its Autumn 2026 Risk Assessment Questionnaire.",
+          "sourceIndexes": [
+            0
+          ]
+        },
+        {
+          "kind": "verified-fact",
+          "text": "It highlights concentration across AI vendors, model developers and infrastructure, and warns that proprietary tools can increase switching costs.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "The December publication adds sector-level adoption-stage and dependency evidence to previously tracked individual payment-agent announcements.",
+      "bankingImplication": "Analysis: assess permissions and operational fallback alongside model choice when evaluating business-payment agents.",
+      "uncertainty": "Survey adoption is not proof of safe outcomes. The separate provider survey covers 86 financial institutions and is explicitly indicative. PDF text was retrieved; its visual rendering and the HTML release could not be retrieved.",
+      "recommendation": "Map model, cloud and API dependencies for one payment workflow and test a provider-exit scenario.",
+      "sources": [
+        {
+          "title": "EBA Innovation Trends Factsheet 2026",
+          "publisher": "European Banking Authority",
+          "url": "https://www.eba.europa.eu/sites/default/files/2026-12/32cc4974-3358-4712-b2ff-2b6b46565e48/EBA%20innovation%20trends%20factsheet.pdf",
+          "publishedAt": "2026-12-03",
+          "type": "primary",
+          "urlStatus": "verified"
+        },
+        {
+          "title": "Nearly all EU banks use AI: EBA Innovation Trends Factsheet release — HTML retrieval unverified",
+          "publisher": "European Banking Authority",
+          "url": "https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security",
+          "publishedAt": "2026-12-03",
+          "type": "primary",
+          "urlStatus": "unverified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "foundation",
+          "id": "ai-governance",
+          "reason": "Explains accountable controls and dependency management, not a regulatory compliance determination.",
+          "title": "AI Governance",
+          "url": "/foundations/ai-governance"
+        },
+        {
+          "type": "foundation",
+          "id": "agentic-ai",
+          "reason": "Helps distinguish suggestions, bounded execution and delegated payment actions.",
+          "title": "AI Agents & Agentic AI",
+          "url": "/foundations/agentic-ai"
+        },
+        {
+          "type": "programme",
+          "id": "decision-assurance",
+          "reason": "Connects agent decisions with evidence and operational review.",
+          "title": "Decision assurance",
+          "url": "/use-case-studio/value-map/decision-assurance"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-12-03-rbc-commercial-ai-treasury-plans",
+      "title": "RBC points its next AI phase toward commercial treasury",
+      "summary": "RBC's results remarks describe planned AI-enabled treasury and balance-sheet services for Commercial Banking clients.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "eventDate": "2026-12-03",
+      "sourcePublishedAt": "2026-12-03",
+      "verifiedAt": "2026-12-04",
+      "eventStage": "announcement",
+      "regions": [
+        "north-america"
+      ],
+      "storylineIds": [
+        "relationship-intelligence",
+        "intelligent-banking-operations",
+        "bank-ai-transformation"
+      ],
+      "claims": [
+        {
+          "kind": "proposal",
+          "text": "In its 3 December results-call remarks, RBC says it will launch AI-enabled treasury solutions and balance-sheet management for Commercial Banking clients.",
+          "sourceIndexes": [
+            0
+          ]
+        },
+        {
+          "kind": "company-claim",
+          "text": "RBC describes its next AI phase as redesigning cross-functional processes, including KYC and onboarding, to increase capacity.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "The results remarks add a specific commercial-client service direction to the bank-transformation storyline, beyond general employee productivity.",
+      "bankingImplication": "Analysis: treasury advice could connect cash-flow interpretation with client action, provided recommendations remain distinguishable from authorized execution.",
+      "uncertainty": "These are forward-looking remarks, not evidence of a live commercial product, customer uptake or measured treasury outcomes. Detailed controls and launch dates are not established here.",
+      "recommendation": "Prototype a cash-position explanation with explicit assumptions and reviewer sign-off before adding payment or investment execution.",
+      "sources": [
+        {
+          "title": "RBC Fourth Quarter 2026 Results Conference Call — prepared remarks",
+          "publisher": "Royal Bank of Canada",
+          "url": "https://www.rbc.com/investor-relations/_assets-custom/pdf/2026q4speech.pdf",
+          "publishedAt": "2026-12-03",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "use-case",
+          "id": "sme-cash-flow-forecaster",
+          "reason": "Provides learning context for cash-position assumptions; it is not evidence of RBC's implementation.",
+          "title": "SME Cash Flow Forecaster",
+          "url": "/use-case-studio/sme-cash-flow-forecaster"
+        },
+        {
+          "type": "programme",
+          "id": "relationship-intelligence",
+          "reason": "Connects client context with useful, reviewable service recommendations.",
+          "title": "Relationship intelligence platform (RM + AI-native CRM)",
+          "url": "/use-case-studio/value-map/relationship-intelligence"
+        },
+        {
+          "type": "foundation",
+          "id": "ai-transformation-leadership",
+          "reason": "Frames the shift from isolated tools to accountable process redesign.",
+          "title": "AI Transformation Leadership",
+          "url": "/foundations/ai-transformation-leadership"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-12-03-pboc-ai-financing-risk",
+      "title": "PBOC governor connects AI financing with cross-border risk",
+      "summary": "Pan Gongsheng's conference speech raises concerns about leveraged AI investment and financing links between large AI firms and smaller businesses.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "eventDate": "2026-12-03",
+      "sourcePublishedAt": "2026-12-03",
+      "verifiedAt": "2026-12-04",
+      "eventStage": "announcement",
+      "regions": [
+        "asia-pacific"
+      ],
+      "storylineIds": [
+        "ai-credit-decisions",
+        "trust-and-ai-controls"
+      ],
+      "claims": [
+        {
+          "kind": "verified-fact",
+          "text": "At the PBOC-IMF conference, Pan warned that AI investment in some countries relies on risky borrowing and shadow banking, while some large AI firms extend financing to SMEs and act like financial intermediaries.",
+          "sourceIndexes": [
+            0
+          ]
+        },
+        {
+          "kind": "proposal",
+          "text": "He said PBOC would strengthen research on AI's economic and financial effects and improve financing support for AI enterprises.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "This December speech adds AI-sector financing chains to the existing storyline on operational and valuation risks. It announces no specific bank lending rule.",
+      "bankingImplication": "Analysis: business-credit teams should examine shared counterparties and indirect exposure to AI infrastructure and vendor finance.",
+      "uncertainty": "The speech presents the governor's assessment; it does not independently quantify exposures or establish that a particular borrower is distressed. English wording is an editorial paraphrase of the Chinese original.",
+      "recommendation": "Stress-test a sample of AI-linked borrowers for refinancing, revenue concentration and common financing dependencies.",
+      "sources": [
+        {
+          "title": "中国人民银行行长潘功胜在中国人民银行-国际货币基金组织关于“人工智能、货币政策和金融稳定”高级别会议上的致辞",
+          "publisher": "People's Bank of China",
+          "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120308474624672/index.html",
+          "publishedAt": "2026-12-03",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "programme",
+          "id": "portfolio-intelligence",
+          "reason": "Connects macro financing concerns with portfolio-level evidence gathering, not a claim of deployed PBOC tooling.",
+          "title": "Signal-led portfolio intelligence",
+          "url": "/use-case-studio/value-map/portfolio-intelligence"
+        },
+        {
+          "type": "use-case",
+          "id": "credit-council-review",
+          "reason": "Provides context for challenging concentration and refinancing assumptions in credit review.",
+          "title": "Credit Council Review",
+          "url": "/use-case-studio/credit-council-review"
+        },
+        {
+          "type": "foundation",
+          "id": "ai-governance",
+          "reason": "Supports documenting assumptions, uncertainty and accountable decisions.",
+          "title": "AI Governance",
+          "url": "/foundations/ai-governance"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-12-04-bis-ai-fx-borrowing",
+      "title": "BIS research adds currency risk to the AI-financing storyline",
+      "summary": "BIS Bulletin 142 examines AI firms' foreign-currency borrowing and potential pressure on other borrowers' funding costs.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "eventDate": "2026-12-04",
+      "sourcePublishedAt": "2026-12-04",
+      "verifiedAt": "2026-12-05",
+      "eventStage": "research",
+      "regions": [
+        "global"
+      ],
+      "storylineIds": [
+        "ai-credit-decisions",
+        "trust-and-ai-controls"
+      ],
+      "claims": [
+        {
+          "kind": "verified-fact",
+          "text": "The authors report expanding foreign-currency borrowing by AI firms: larger firms use multiple bond currencies, while smaller firms mainly borrow through US-dollar loans.",
+          "sourceIndexes": [
+            0
+          ]
+        },
+        {
+          "kind": "analysis",
+          "text": "The authors argue that planned AI investment could increase FX bond issuance and raise other borrowers' funding costs if demand does not keep pace. They identify currency mismatch and refinancing risks.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "The 4 December publication adds currency and funding-market research to earlier central-bank warnings about AI financing chains.",
+      "bankingImplication": "Analysis: business-credit review should connect debt currency, revenue currency, hedging and refinancing assumptions.",
+      "uncertainty": "These are the authors' research views, not necessarily BIS or member-central-bank positions. Spending scenarios are not forecasts or evidence that an individual borrower is distressed.",
+      "recommendation": "Stress-test an AI-linked borrower sample for currency mismatch, hedge expiry and refinancing concentration.",
+      "sources": [
+        {
+          "title": "AI firms' FX borrowing — BIS Bulletin 142",
+          "publisher": "Bank for International Settlements",
+          "url": "https://www.bis.org/publications/bulletin-142-ai-firms-fx-borrowing",
+          "publishedAt": "2026-12-04",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "programme",
+          "id": "portfolio-intelligence",
+          "reason": "Connects financing research with portfolio evidence gathering; it is not a claim of BIS using the site's programme.",
+          "title": "Signal-led portfolio intelligence",
+          "url": "/use-case-studio/value-map/portfolio-intelligence"
+        },
+        {
+          "type": "use-case",
+          "id": "credit-council-review",
+          "reason": "Provides a place to challenge currency and refinancing assumptions in a credit review.",
+          "title": "Credit Council Review",
+          "url": "/use-case-studio/credit-council-review"
+        },
+        {
+          "type": "foundation",
+          "id": "ai-governance",
+          "reason": "Supports recording assumptions, uncertainty and accountable review.",
+          "title": "AI Governance",
+          "url": "/foundations/ai-governance"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-12-04-ecb-task-specific-ai-controls",
+      "title": "ECB describes task-specific AI with inventory and human review",
+      "summary": "An ECB speech describes operational AI tools and controls, while distinguishing future assistants from current use.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "eventDate": "2026-12-04",
+      "sourcePublishedAt": "2026-12-04",
+      "verifiedAt": "2026-12-05",
+      "eventStage": "announcement",
+      "regions": [
+        "europe"
+      ],
+      "storylineIds": [
+        "banking-ai-capabilities",
+        "bank-ai-transformation",
+        "trust-and-ai-controls"
+      ],
+      "claims": [
+        {
+          "kind": "verified-fact",
+          "text": "In a 4 December speech, ECB Vice-President Boris Vujčić describes controlled agents for charts and briefings, Athena document search, a single AI inventory, dedicated risk analysis and human validation of generated outputs.",
+          "sourceIndexes": [
+            0
+          ]
+        },
+        {
+          "kind": "proposal",
+          "text": "The speech says the ECB's 2027 digitalisation programme will deliver at least 25 AI assistants; this is a future programme, not a completed rollout.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "The new speech provides an operating-model example for the transformation storyline, rather than a new commercial-bank deployment.",
+      "bankingImplication": "Analysis: task-specific tools can be evaluated against defined evidence, review steps and accountable owners.",
+      "uncertainty": "The operating practices are institution-reported. The speech does not independently establish bank-level savings or prove that these controls transfer unchanged to commercial workflows.",
+      "recommendation": "Evaluate one document assistant against a reference set and record its owner, risks, review process and correction path.",
+      "sources": [
+        {
+          "title": "The AI opportunity for the euro area and the ECB",
+          "publisher": "European Central Bank",
+          "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+          "publishedAt": "2026-12-04",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "programme",
+          "id": "document-intelligence",
+          "reason": "Connects a task-specific institutional example with document evidence and review.",
+          "title": "Document intelligence",
+          "url": "/use-case-studio/value-map/document-intelligence"
+        },
+        {
+          "type": "use-case",
+          "id": "document-intelligence-platform",
+          "reason": "Offers practitioner learning context, not evidence that the ECB uses this prototype.",
+          "title": "Document Intelligence Platform",
+          "url": "/use-case-studio/document-intelligence-platform"
+        },
+        {
+          "type": "foundation",
+          "id": "retrieval-evaluation",
+          "reason": "Supports evaluating document answers against evidence rather than treating usage as accuracy.",
+          "title": "Retrieval Evaluation",
+          "url": "/foundations/retrieval-evaluation"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-12-03-noah-catena-finance-agents",
+      "title": "Noah and Catena announce agents bounded by financial permissions",
+      "summary": "Late discovery: Noah's 3 December platform announcement targets supplier, invoice, payment and payroll workflows with separate execution controls.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "eventDate": "2026-12-03",
+      "sourcePublishedAt": "2026-12-03",
+      "verifiedAt": "2026-12-05",
+      "eventStage": "announcement",
+      "regions": [
+        "europe"
+      ],
+      "storylineIds": [
+        "intelligent-banking-operations",
+        "trust-and-ai-controls"
+      ],
+      "claims": [
+        {
+          "kind": "company-claim",
+          "text": "Noah says its Agentic Finance Platform with Catena separates agent reasoning from deterministic financial permissions and execution, stopping out-of-rule payments for human intervention.",
+          "sourceIndexes": [
+            0
+          ]
+        },
+        {
+          "kind": "company-claim",
+          "text": "The announced scope includes supplier onboarding, invoices, payments, payroll and reconciliation. Catena supplies agent identity and authority controls, while Noah supplies payment infrastructure.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "Late discovery during the 4 December review: the 3 December announcement extends the agent-payment storyline into corporate finance workflows; its original date is preserved.",
+      "bankingImplication": "Analysis: business banks could compare this separation of authority and execution with their own treasury integration controls.",
+      "uncertainty": "The release does not independently demonstrate permission enforcement, named customer outcomes or regulatory approval of every advertised use case. Existing customer counts do not establish platform adoption.",
+      "recommendation": "Request a sandbox demonstration of rejected payments, changed supplier details, expired mandates and audit evidence before considering a partnership.",
+      "sources": [
+        {
+          "title": "Noah Launches Agentic Finance Platform, Giving AI Agents the Power to Move Money While Ensuring Humans Stay in Charge",
+          "publisher": "Noah",
+          "url": "https://noah.com/blog/noah-agentic-finance-platform",
+          "publishedAt": "2026-12-03",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "foundation",
+          "id": "agentic-ai",
+          "reason": "Explains bounded tool execution and permissions without implying endorsement of a vendor.",
+          "title": "AI Agents & Agentic AI",
+          "url": "/foundations/agentic-ai"
+        },
+        {
+          "type": "use-case",
+          "id": "ai-decision-audit-trail",
+          "reason": "Provides learning context for connecting instructions, authority and executed transactions.",
+          "title": "AI Decision Audit Trail",
+          "url": "/use-case-studio/ai-decision-audit-trail"
+        },
+        {
+          "type": "programme",
+          "id": "decision-assurance",
+          "reason": "Connects financial automation with evidence, exceptions and accountable review.",
+          "title": "Decision assurance",
+          "url": "/use-case-studio/value-map/decision-assurance"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-12-03-rbi-model-risk-guidance",
+      "title": "RBI publishes model-risk guidance covering agentic AI",
+      "summary": "Late discovery: RBI's 3 December guidance addresses model lifecycle governance, third-party models and AI action controls.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "eventDate": "2026-12-03",
+      "sourcePublishedAt": "2026-12-03",
+      "verifiedAt": "2026-12-06",
+      "eventStage": "regulation",
+      "regions": [
+        "asia-pacific"
+      ],
+      "storylineIds": [
+        "trust-and-ai-controls",
+        "ai-credit-decisions",
+        "banking-ai-capabilities"
+      ],
+      "claims": [
+        {
+          "kind": "verified-fact",
+          "text": "RBI's guidance covers internal and third-party models, proportionate model-risk tiering, validation, monitoring and human oversight. Its stated scope includes commercial banks and specified other regulated entities.",
+          "sourceIndexes": [
+            0
+          ]
+        },
+        {
+          "kind": "verified-fact",
+          "text": "For models that invoke tools or execute actions, it describes defined usage scope, action limits, authorization, least-privilege access and traceability. Applicable RBI Directions prevail in an inconsistency.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "Late discovery during the 5 December review: the 3 December guidance adds an explicit agent-action control framework to the ongoing governance storyline.",
+      "bankingImplication": "Analysis: credit and operations teams should assess the full AI workflow, including vendor components and tools that can change customer outcomes.",
+      "uncertainty": "This is RBI guidance with a defined scope, not a universal AI law. This edition does not establish institution-specific compliance or invent an implementation deadline.",
+      "recommendation": "Ask model risk and compliance to map the guidance to one material lending or servicing workflow and identify evidence gaps.",
+      "sources": [
+        {
+          "title": "Guidance on Regulatory Principles for Model Risk Management, 2026",
+          "publisher": "Reserve Bank of India",
+          "url": "https://rbi.org.in/scripts/Bs_viewcontent.aspx?Id=5240",
+          "publishedAt": "2026-12-03",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "foundation",
+          "id": "ai-governance",
+          "reason": "Provides learning context for accountable model ownership; it is not a legal compliance assessment.",
+          "title": "AI Governance",
+          "url": "/foundations/ai-governance"
+        },
+        {
+          "type": "use-case",
+          "id": "ai-decision-audit-trail",
+          "reason": "Connects tool actions with traceable decisions without implying RBI deployment of a site prototype.",
+          "title": "AI Decision Audit Trail",
+          "url": "/use-case-studio/ai-decision-audit-trail"
+        },
+        {
+          "type": "programme",
+          "id": "credit-council",
+          "reason": "Frames governed review of material model-assisted credit decisions.",
+          "title": "Credit decisioning and Credit Council",
+          "url": "/use-case-studio/value-map/credit-council"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-12-03-uk-ai-consortium-report",
+      "title": "UK AI Consortium examines system-level assurance and shared dependencies",
+      "summary": "Late discovery: the 3 December report develops members' ideas on explainability, agents, concentration and contagion; it is not Bank or FCA policy.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "eventDate": "2026-12-03",
+      "sourcePublishedAt": "2026-12-03",
+      "verifiedAt": "2026-12-06",
+      "eventStage": "research",
+      "regions": [
+        "europe"
+      ],
+      "storylineIds": [
+        "trust-and-ai-controls",
+        "banking-ai-capabilities",
+        "bank-ai-transformation"
+      ],
+      "claims": [
+        {
+          "kind": "verified-fact",
+          "text": "The report, published by the Bank of England on 3 December, presents Consortium members' analysis across explainability, AI edge cases, concentration and contagion.",
+          "sourceIndexes": [
+            0
+          ]
+        },
+        {
+          "kind": "analysis",
+          "text": "Members argue that assurance must address interconnected system components and that workable human oversight needs clear authority, timing, intervention points and fallback arrangements.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "Late discovery in the 5 December review: a new report adds detailed governance analysis to earlier UK financial-stability warnings, preserving its actual 3 December publication date.",
+      "bankingImplication": "Analysis: testing a model alone may miss failures arising from prompts, retrieval, tools and common providers in a business-banking workflow.",
+      "uncertainty": "The report expressly excludes Bank/FCA policy or formal guidance status. Members participated personally; their analysis is not automatically the position of their employers or evidence of implemented controls.",
+      "recommendation": "Test a workflow failure scenario across retrieval, model, vendor and intervention steps, recording whether a human can act in time.",
+      "sources": [
+        {
+          "title": "Artificial Intelligence Consortium Report 2026",
+          "publisher": "Bank of England — Consortium members' report",
+          "url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026",
+          "publishedAt": "2026-12-03",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "foundation",
+          "id": "ai-evaluations",
+          "reason": "Supports evaluating the complete system and intended outcomes rather than a model score alone.",
+          "title": "AI Evaluations",
+          "url": "/foundations/ai-evaluations"
+        },
+        {
+          "type": "foundation",
+          "id": "human-in-the-loop",
+          "reason": "Connects oversight design with authority and intervention timing.",
+          "title": "Human-in-the-Loop Systems",
+          "url": "/foundations/human-in-the-loop"
+        },
+        {
+          "type": "programme",
+          "id": "decision-assurance",
+          "reason": "Provides practitioner context for traceability and failure evidence, not proof of a Consortium implementation.",
+          "title": "Decision assurance",
+          "url": "/use-case-studio/value-map/decision-assurance"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-12-07-glia-authentication-workflows",
+      "title": "Glia adds reusable authentication policies to agent workflows",
+      "summary": "Glia announces institution-defined verification policies for banking tasks performed through its agent workflows.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "eventDate": "2026-12-07",
+      "sourcePublishedAt": "2026-12-07",
+      "verifiedAt": "2026-12-08",
+      "eventStage": "announcement",
+      "regions": [
+        "north-america"
+      ],
+      "storylineIds": [
+        "intelligent-banking-operations",
+        "trust-and-ai-controls"
+      ],
+      "claims": [
+        {
+          "kind": "company-claim",
+          "text": "Glia says institutions can configure reusable verification policies including retry limits, fallback procedures and conditions for reusing completed authentication, with authentication events recorded for review.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "The 7 December announcement adds a concrete verification-policy capability to the existing agent-action control storyline.",
+      "bankingImplication": "Analysis: business servicing needs a distinction between identifying a user and authorizing a specific action or company signing mandate.",
+      "uncertainty": "The announcement does not independently prove fraud reduction, policy enforcement or support for corporate multi-signatory mandates. Vendor-wide customer counts are not feature adoption evidence.",
+      "recommendation": "Test authentication reuse, step-up checks, expired sessions and company signing authority in a sandbox before expanding agent permissions.",
+      "sources": [
+        {
+          "title": "Glia Removes Key Authentication Barrier to Scaling Agentic AI in Banking",
+          "publisher": "Glia",
+          "url": "https://www.glia.com/news/glia-removes-key-authentication-barrier-to-scaling-agentic-ai-in-banking",
+          "publishedAt": "2026-12-07",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "programme",
+          "id": "servicing-agents",
+          "reason": "Connects servicing tasks with controlled action; no bank adoption of site prototypes is implied.",
+          "title": "Servicing operations agents",
+          "url": "/use-case-studio/value-map/servicing-agents"
+        },
+        {
+          "type": "use-case",
+          "id": "ai-decision-audit-trail",
+          "reason": "Provides learning context for tracing identity checks, authority and actions.",
+          "title": "AI Decision Audit Trail",
+          "url": "/use-case-studio/ai-decision-audit-trail"
+        },
+        {
+          "type": "foundation",
+          "id": "agentic-ai",
+          "reason": "Explains bounded permissions and tool execution.",
+          "title": "AI Agents & Agentic AI",
+          "url": "/foundations/agentic-ai"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-12-07-ecb-frontier-ai-plan-review",
+      "title": "ECB reiterates its review of banks' frontier-AI cyber plans",
+      "summary": "Claudia Buch's 7 December speech confirms ongoing review and planned sharing of findings with industry.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "eventDate": "2026-12-07",
+      "sourcePublishedAt": "2026-12-07",
+      "verifiedAt": "2026-12-08",
+      "eventStage": "announcement",
+      "regions": [
+        "europe"
+      ],
+      "storylineIds": [
+        "trust-and-ai-controls",
+        "banking-ai-capabilities"
+      ],
+      "claims": [
+        {
+          "kind": "verified-fact",
+          "text": "Buch says ECB Banking Supervision is reviewing action plans requested from bank CEOs in July concerning frontier-AI cyber threats.",
+          "sourceIndexes": [
+            0
+          ]
+        },
+        {
+          "kind": "proposal",
+          "text": "She says findings and good practices will be shared with industry; the speech does not present those results.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "This is a dated public reaffirmation of ongoing supervisory work, not a claim that the review began on 7 December or that a new rule was issued.",
+      "bankingImplication": "Analysis: resilience plans should demonstrate accountable remediation and common-provider dependencies, rather than list AI threats alone.",
+      "uncertainty": "No bank-specific assessment, newly imposed deadline or published review outcome is established here.",
+      "recommendation": "Review evidence for one cyber scenario, including dependency mapping, fallback ownership and tested recovery.",
+      "sources": [
+        {
+          "title": "The future of money and finance in Europe",
+          "publisher": "European Central Bank — Banking Supervision",
+          "url": "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261207~701f447c30.en.html",
+          "publishedAt": "2026-12-07",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "programme",
+          "id": "decision-assurance",
+          "reason": "Connects supervisory review with evidence and accountable remediation.",
+          "title": "Decision assurance",
+          "url": "/use-case-studio/value-map/decision-assurance"
+        },
+        {
+          "type": "foundation",
+          "id": "ai-governance",
+          "reason": "Frames oversight and shared dependencies; it is not a compliance determination.",
+          "title": "AI Governance",
+          "url": "/foundations/ai-governance"
+        },
+        {
+          "type": "foundation",
+          "id": "ai-evaluations",
+          "reason": "Supports testing control effectiveness rather than relying on written plans.",
+          "title": "AI Evaluations",
+          "url": "/foundations/ai-evaluations"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-12-04-clicx-aws-engineering-agents",
+      "title": "AWS describes CLICX's use of an engineering agent",
+      "summary": "Late discovery: AWS's 4 December case announcement describes Kiro use for bank engineering and operational work.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "eventDate": "2026-12-04",
+      "sourcePublishedAt": "2026-12-04",
+      "verifiedAt": "2026-12-08",
+      "eventStage": "announcement",
+      "regions": [
+        "asia-pacific"
+      ],
+      "storylineIds": [
+        "banking-ai-capabilities",
+        "bank-ai-transformation"
+      ],
+      "claims": [
+        {
+          "kind": "company-claim",
+          "text": "AWS says CLICX engineers use Kiro for cost monitoring, workload scaling and architecture mapping. The case describes a bank already launched in June, not a December bank launch.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "Late discovery during the 7 December review: a 4 December disclosure adds engineering-agent use to the transformation storyline. Unknown adoption dates are not guessed.",
+      "bankingImplication": "Analysis: engineering copilots may support operational capacity, but production changes need distinct review and execution controls.",
+      "uncertainty": "The source is a vendor case announcement. Cloud-cost improvements cannot be attributed to AI from this evidence; no independently verified agent productivity result is asserted.",
+      "recommendation": "Test an agent on read-only architecture mapping, checking coverage and errors before granting change permissions.",
+      "sources": [
+        {
+          "title": "CLICX Builds Thailand's First Virtual Bank End-to-End on AWS",
+          "publisher": "Amazon Web Services",
+          "url": "https://press.aboutamazon.com/aws/2026/12/clicx-builds-thailands-first-virtual-bank-end-to-end-on-aws-to-extend-financial-inclusion-to-gig-economy-and-informal-workers-through-secure-and-accessible-services",
+          "publishedAt": "2026-12-04",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "foundation",
+          "id": "agentic-ai",
+          "reason": "Explains tool permissions and bounded execution in engineering workflows.",
+          "title": "AI Agents & Agentic AI",
+          "url": "/foundations/agentic-ai"
+        },
+        {
+          "type": "foundation",
+          "id": "ai-evaluations",
+          "reason": "Supports evaluating mapping accuracy and omissions, not just generation speed.",
+          "title": "AI Evaluations",
+          "url": "/foundations/ai-evaluations"
+        },
+        {
+          "type": "programme",
+          "id": "decision-assurance",
+          "reason": "Provides context for auditable production-change approval without implying CLICX uses this programme.",
+          "title": "Decision assurance",
+          "url": "/use-case-studio/value-map/decision-assurance"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-12-08-finastra-ncino-servicing",
+      "title": "Finastra and nCino connect commercial origination with servicing",
+      "summary": "The collaboration targets approved-loan data handoffs and describes a foundation for future AI-driven lending processes.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "eventDate": "2026-12-08",
+      "sourcePublishedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
+      "eventStage": "announcement",
+      "regions": [
+        "north-america"
+      ],
+      "storylineIds": [
+        "ai-credit-decisions",
+        "intelligent-banking-operations"
+      ],
+      "claims": [
+        {
+          "kind": "company-claim",
+          "text": "Finastra says approved commercial loan data will move from nCino into Loan IQ through Loan IQ Nexus, with validation and exception handling intended to reduce rekeying and reconciliation. It describes this as infrastructure for continued automation and AI-driven lending.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "The 8 December announcement extends the lending-handoff storyline into servicing; it is distinct from the earlier Lama AI closing-document integration.",
+      "bankingImplication": "Analysis: reliable approved-term transfer is a prerequisite for useful downstream AI and monitoring.",
+      "uncertainty": "This is an integration announcement, not evidence of autonomous underwriting, named bank adoption or independently measured lending outcomes.",
+      "recommendation": "Test approved-term reconciliation, exception ownership and audit records before adding AI-dependent servicing steps.",
+      "sources": [
+        {
+          "title": "Finastra and nCino connect origination and servicing to accelerate business lending",
+          "publisher": "Finastra",
+          "url": "https://www.finastra.com/press-media/finastra-and-ncino-connect-origination-and-servicing-accelerate-business-lending",
+          "publishedAt": "2026-12-08",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "programme",
+          "id": "credit-council",
+          "reason": "Connects approved credit terms with governed downstream handoffs, not a claim of prototype adoption.",
+          "title": "Credit decisioning and Credit Council",
+          "url": "/use-case-studio/value-map/credit-council"
+        },
+        {
+          "type": "use-case",
+          "id": "credit-memo-drafting-assistant",
+          "reason": "Offers a starting point for checking term fidelity across decision and document stages.",
+          "title": "Credit Memo Drafting Assistant",
+          "url": "/use-case-studio/credit-memo-drafting-assistant"
+        },
+        {
+          "type": "foundation",
+          "id": "ai-evaluations",
+          "reason": "Supports validating fields and exceptions before relying on AI-generated outputs.",
+          "title": "AI Evaluations",
+          "url": "/foundations/ai-evaluations"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-12-08-bpi-agent-access-principles",
+      "title": "BPI proposes principles for AI agents accessing bank accounts",
+      "summary": "The banking trade group's position addresses permissioned access, identifiable agents and accountability; it is not a new law.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "eventDate": "2026-12-08",
+      "sourcePublishedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
+      "eventStage": "announcement",
+      "regions": [
+        "north-america"
+      ],
+      "storylineIds": [
+        "trust-and-ai-controls",
+        "intelligent-banking-operations"
+      ],
+      "claims": [
+        {
+          "kind": "proposal",
+          "text": "BPI advocates bank-authorized agent channels rather than password collection or screen scraping, separately identifiable agents, revocable authority, consequence-based approvals and AI-provider liability for attributable harm.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "The 8 December principles add a concrete trade-group position to the agent-access storyline beyond individual product announcements.",
+      "bankingImplication": "Analysis: business-bank agent partnerships need explicit agreement on identity, delegated authority, records and responsibility.",
+      "uncertainty": "These are BPI's developing principles, not enacted requirements or necessarily every member bank's position. Consumer-focused proposals do not settle corporate signing rules or actual legal liability.",
+      "recommendation": "Compare an agent-access proposal against existing mandates and contracts, documenting unresolved authority and liability questions.",
+      "sources": [
+        {
+          "title": "Principles for AI Agents Accessing Customers' Bank Accounts",
+          "publisher": "Bank Policy Institute",
+          "url": "https://bpi.com/principles-for-ai-agents-accessing-customers-bank-accounts/",
+          "publishedAt": "2026-12-08",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "foundation",
+          "id": "agentic-ai",
+          "reason": "Explains bounded agent execution and delegated permissions.",
+          "title": "AI Agents & Agentic AI",
+          "url": "/foundations/agentic-ai"
+        },
+        {
+          "type": "use-case",
+          "id": "ai-decision-audit-trail",
+          "reason": "Provides learning context for reconstructing authorization and actions.",
+          "title": "AI Decision Audit Trail",
+          "url": "/use-case-studio/ai-decision-audit-trail"
+        },
+        {
+          "type": "foundation",
+          "id": "ai-governance",
+          "reason": "Frames accountable partnerships without providing a legal compliance conclusion.",
+          "title": "AI Governance",
+          "url": "/foundations/ai-governance"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-12-07-deutsche-bank-alphasense",
+      "title": "Deutsche Bank expands access to AlphaSense market intelligence",
+      "summary": "Late discovery: AlphaSense's 7 December enterprise announcement covers Investment Bank and Corporate Bank front-office research.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "eventDate": "2026-12-07",
+      "sourcePublishedAt": "2026-12-07",
+      "verifiedAt": "2026-12-09",
+      "eventStage": "announcement",
+      "regions": [
+        "europe"
+      ],
+      "storylineIds": [
+        "relationship-intelligence",
+        "bank-ai-transformation",
+        "banking-ai-capabilities"
+      ],
+      "claims": [
+        {
+          "kind": "company-claim",
+          "text": "AlphaSense announced an enterprise agreement expanding AI market-intelligence access across Deutsche Bank's Investment Bank and Corporate Bank, using research content, financial data and expert interviews to support front-office work.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "Late discovery in the 8 December review: the 7 December announcement adds a specific corporate-bank research workflow to the relationship-intelligence storyline. Actual rollout dates are not inferred.",
+      "bankingImplication": "Analysis: cited sector and company intelligence could support client preparation when entitlement, freshness and reviewer judgment are maintained.",
+      "uncertainty": "The company-issued release does not independently establish research accuracy, client outcomes or banker productivity. Platform-wide customer figures are not rollout evidence.",
+      "recommendation": "Evaluate a cited client-preparation brief against a reviewed reference set, including stale facts, source permissions and unsupported inferences.",
+      "sources": [
+        {
+          "title": "AlphaSense Announces Enterprise Agreement with Deutsche Bank to Deliver AI-Powered Market Intelligence",
+          "publisher": "AlphaSense — company-issued GlobeNewswire release",
+          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416257/0/en/alphasense-announces-enterprise-agreement-with-deutsche-bank-to-deliver-ai-powered-market-intelligence.html",
+          "publishedAt": "2026-12-07",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "relatedContent": [
+        {
+          "type": "programme",
+          "id": "relationship-intelligence",
+          "reason": "Connects company research with useful client context.",
+          "title": "Relationship intelligence platform (RM + AI-native CRM)",
+          "url": "/use-case-studio/value-map/relationship-intelligence"
+        },
+        {
+          "type": "use-case",
+          "id": "continuous-relationship-intelligence",
+          "reason": "Offers learning context for monitored client signals; no Deutsche Bank adoption of this prototype is implied.",
+          "title": "Continuous Relationship Intelligence",
+          "url": "/use-case-studio/continuous-relationship-intelligence"
+        },
+        {
+          "type": "foundation",
+          "id": "retrieval-evaluation",
+          "reason": "Supports checking cited evidence, freshness and coverage before using generated advice.",
+          "title": "Retrieval Evaluation",
+          "url": "/foundations/retrieval-evaluation"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-12-10-databricks-financial-context-engines",
+      "title": "Databricks packages financial context for banking agents",
+      "summary": "Databricks announces Genie for Financial Services, connecting domain definitions, governed data and benchmark questions. Vendor claims require bank-specific evaluation.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "eventDate": "2026-12-10",
+      "sourcePublishedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
+      "eventStage": "announcement",
+      "regions": [
+        "north-america"
+      ],
+      "storylineIds": [
+        "banking-ai-capabilities",
+        "ai-credit-decisions"
+      ],
+      "claims": [
+        {
+          "kind": "company-claim",
+          "text": "Databricks says five financial context engines are available, including commercial credit, finance/treasury and KYC/AML workflows, with ontologies and evaluation questions grounded in a firm's governed data.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "A dated industry product launch adds packaged banking context to the capabilities storyline; it is not evidence of a named bank going live.",
+      "bankingImplication": "Analysis: semantic consistency and reproducible calculations should be procurement criteria alongside model quality. Test whether a credit exposure answer reconciles to an authorised source and definition.",
+      "uncertainty": "Availability and performance remain vendor assertions. This review establishes no independent accuracy, cost saving or bank production outcome.",
+      "recommendation": "Proposed experiment: use synthetic or approved data to compare answers against finance-approved calculations; score definition fidelity, access enforcement and source traceability before considering operational use.",
+      "relatedContent": [
+        {
+          "type": "use-case",
+          "id": "business-banking-ontology-annotation-layer",
+          "reason": "Provides a practice model for explicit banking definitions; no deployment of this site's prototype is implied.",
+          "title": "Business Banking Ontology Annotation Layer",
+          "url": "/use-case-studio/business-banking-ontology-annotation-layer"
+        },
+        {
+          "type": "foundation",
+          "id": "ai-evaluations",
+          "reason": "Supports testing the proposed system against bank-owned benchmark questions rather than accepting vendor performance claims.",
+          "title": "AI Evaluations",
+          "url": "/foundations/ai-evaluations"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Databricks Launches Genie for Financial Services",
+          "publisher": "Databricks",
+          "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-launches-genie-financial-services?itm_category=home&itm_offer=databricks-launches-genie-financial-services&itm_page=home",
+          "publishedAt": "2026-12-10",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "supersededBy": []
+    },
+    {
+      "id": "development-2026-12-09-ecb-cryptography-preparedness",
+      "title": "ECB links AI resilience with cryptographic preparedness",
+      "summary": "Late discovery: Frank Elderson's 9 December remarks discuss cryptographic agility and supervisory engagement, while explicitly withholding any claim of a demonstrated AI cryptographic breakthrough.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "eventDate": "2026-12-09",
+      "sourcePublishedAt": "2026-12-09",
+      "verifiedAt": "2026-12-11",
+      "eventStage": "announcement",
+      "regions": [
+        "europe"
+      ],
+      "storylineIds": [
+        "trust-and-ai-controls",
+        "bank-ai-transformation"
+      ],
+      "claims": [
+        {
+          "kind": "verified-fact",
+          "text": "In remarks dated 9 December, Elderson says supervisors have begun engaging banks about cryptographic preparedness; he states that no practical AI breakthrough against cryptography has yet been demonstrated.",
+          "sourceIndexes": [
+            0
+          ]
+        }
+      ],
+      "whatChanged": "Adds a cryptography-specific supervisory preparedness signal to the resilience storyline. Retains the original speech date, distinct from the earlier cyber-plan review and EBA factsheet.",
+      "bankingImplication": "Analysis: payment signing, long-lived customer documents and outsourced services warrant a dependency inventory with accountable owners and tested migration options.",
+      "uncertainty": "A speech is not a newly enacted rule or implementation deadline. This review does not establish that banking encryption has been broken.",
+      "recommendation": "Propose an inventory of critical cryptographic dependencies and ask suppliers for transition and substitution evidence; prioritise by business-service exposure rather than speculative attack dates.",
+      "relatedContent": [
+        {
+          "type": "foundation",
+          "id": "ai-governance",
+          "reason": "Connects board accountability and dependency ownership to the governance learning path; the speech does not endorse this site's content.",
+          "title": "AI Governance",
+          "url": "/foundations/ai-governance"
+        },
+        {
+          "type": "programme",
+          "id": "decision-assurance",
+          "reason": "Offers a practice frame for documenting control decisions and evidence; cryptographic migration still requires specialist security assessment.",
+          "title": "Decision assurance",
+          "url": "/use-case-studio/value-map/decision-assurance"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bank resilience in the age of AI and emerging risks to cryptography",
+          "publisher": "European Central Bank — Banking Supervision",
+          "url": "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261209~f9285d8a10.en.html",
+          "publishedAt": "2026-12-09",
+          "type": "primary",
+          "urlStatus": "verified"
+        }
+      ],
+      "supersededBy": []
+    }
+  ],
+  "briefs": [
+    {
+      "id": "brief-2026-11-22",
+      "title": "Retrospective coverage note: no eligible new event verified",
+      "summary": "This selective review did not verify a qualifying development newly dated 22 November. This is a coverage gap, not a claim that the world was quiet.",
+      "status": "published",
+      "publishedAt": "2026-11-29",
+      "coverageDate": "2026-11-22",
+      "researchCutoff": "2026-11-29T14:08:13.840Z",
+      "researchStatus": "partial",
+      "coverageNote": "Researched retrospectively on 29 November 2026; not a contemporaneous morning edition. Selective global source review across six regions and tracks; completeness is not established, so coverage is partial. No qualifying Latin American announcement was verified for this window. Original event/source dates are preserved; items in a recap may predate its coverage day.",
+      "regionsReviewed": [
+        "north-america",
+        "europe",
+        "asia-pacific",
+        "middle-east",
+        "africa",
+        "latin-america"
+      ],
+      "tracksReviewed": [
+        "relationships",
+        "credit",
+        "transactions",
+        "trust",
+        "capabilities",
+        "transformation"
+      ],
+      "developmentIds": [],
+      "takeaways": [
+        "No news quota should override source verification.",
+        "Later reporting of an older announcement does not make the underlying event new."
+      ],
+      "actions": [
+        {
+          "action": "Extend the source check for the opening day",
+          "proposedOwner": "Research editor",
+          "urgency": "Review this week",
+          "nextStep": "Search original regulator and company archives; add a dated correction if evidence changes.",
+          "decisionDate": "2026-12-02"
+        }
+      ],
+      "watch": [
+        "Original publication dates behind weekend summaries.",
+        "A verified source for any newly reported bank-agent control change."
+      ],
+      "relatedContent": []
+    },
+    {
+      "id": "brief-2026-11-23",
+      "title": "Accountable ownership for banking AI",
+      "summary": "First Financial’s leadership announcement offers an operating-model signal: connect enterprise AI ownership to customer relationships and workflow outcomes.",
+      "status": "published",
+      "publishedAt": "2026-11-29",
+      "coverageDate": "2026-11-23",
+      "researchCutoff": "2026-11-29T14:08:13.840Z",
+      "researchStatus": "partial",
+      "coverageNote": "Researched retrospectively on 29 November 2026; not a contemporaneous morning edition. Selective global source review across six regions and tracks; completeness is not established, so coverage is partial. No qualifying Latin American announcement was verified for this window. Original event/source dates are preserved; items in a recap may predate its coverage day.",
+      "regionsReviewed": [
+        "north-america",
+        "europe",
+        "asia-pacific",
+        "middle-east",
+        "africa",
+        "latin-america"
+      ],
+      "tracksReviewed": [
+        "relationships",
+        "credit",
+        "transactions",
+        "trust",
+        "capabilities",
+        "transformation"
+      ],
+      "developmentIds": [
+        "development-2026-11-23-first-financial-ai-leadership"
+      ],
+      "takeaways": [
+        "A named executive remit is an organisational development, not an AI performance result.",
+        "Use customer workflows to make accountability concrete."
+      ],
+      "actions": [
+        {
+          "action": "Map the sponsor and controls for an RM-assistance pilot",
+          "proposedOwner": "Business banking COO",
+          "urgency": "Review this week",
+          "nextStep": "Assign responsibility across business, technology, data and risk.",
+          "decisionDate": "2026-12-02"
+        }
+      ],
+      "watch": [
+        "A named production use case and evidence of its outcomes.",
+        "Whether leadership changes translate into controlled workflow adoption."
+      ],
+      "relatedContent": []
+    },
+    {
+      "id": "brief-2026-11-24",
+      "title": "Start with a bounded banking workflow",
+      "summary": "Danamon’s AI memorandum identifies collections and telesales as starting points for exploration. The commitment is specific; delivery and outcomes remain unproven.",
+      "status": "published",
+      "publishedAt": "2026-11-29",
+      "coverageDate": "2026-11-24",
+      "researchCutoff": "2026-11-29T14:08:13.840Z",
+      "researchStatus": "partial",
+      "coverageNote": "Researched retrospectively on 29 November 2026; not a contemporaneous morning edition. Selective global source review across six regions and tracks; completeness is not established, so coverage is partial. No qualifying Latin American announcement was verified for this window. Original event/source dates are preserved; items in a recap may predate its coverage day.",
+      "regionsReviewed": [
+        "north-america",
+        "europe",
+        "asia-pacific",
+        "middle-east",
+        "africa",
+        "latin-america"
+      ],
+      "tracksReviewed": [
+        "relationships",
+        "credit",
+        "transactions",
+        "trust",
+        "capabilities",
+        "transformation"
+      ],
+      "developmentIds": [
+        "development-2026-11-24-danamon-aigl-agents"
+      ],
+      "takeaways": [
+        "An MoU defines intent rather than successful deployment.",
+        "Collections and sales require different customer safeguards."
+      ],
+      "actions": [
+        {
+          "action": "Define a bounded agent pilot before procurement",
+          "proposedOwner": "Collections or sales lead",
+          "urgency": "Review this week",
+          "nextStep": "Specify escalation rules, permitted actions and customer-outcome measures.",
+          "decisionDate": "2026-12-02"
+        }
+      ],
+      "watch": [
+        "A pilot scope or production confirmation from the partners.",
+        "Evidence of customer outcomes as well as operational efficiency."
+      ],
+      "relatedContent": []
+    },
+    {
+      "id": "brief-2026-11-25",
+      "title": "Lending journeys and merchant agents move closer to daily work",
+      "summary": "nCino’s Rabobank announcement, Pine Labs’ merchant tools and Cashfree’s payment-control guidance connect AI to specific lending, merchant and approval workflows.",
+      "status": "published",
+      "publishedAt": "2026-11-29",
+      "coverageDate": "2026-11-25",
+      "researchCutoff": "2026-11-29T14:08:13.840Z",
+      "researchStatus": "partial",
+      "coverageNote": "Researched retrospectively on 29 November 2026; not a contemporaneous morning edition. Selective global source review across six regions and tracks; completeness is not established, so coverage is partial. No qualifying Latin American announcement was verified for this window. Original event/source dates are preserved; items in a recap may predate its coverage day.",
+      "regionsReviewed": [
+        "north-america",
+        "europe",
+        "asia-pacific",
+        "middle-east",
+        "africa",
+        "latin-america"
+      ],
+      "tracksReviewed": [
+        "relationships",
+        "credit",
+        "transactions",
+        "trust",
+        "capabilities",
+        "transformation"
+      ],
+      "developmentIds": [
+        "development-2026-11-25-rabobank-ncino-business-lending",
+        "development-2026-11-25-pine-labs-merchant-agents",
+        "development-2026-11-25-cashfree-agent-approval-controls"
+      ],
+      "takeaways": [
+        "Measure lending rework before promising faster automated decisions.",
+        "Merchant data questions can be useful before agents gain spending authority.",
+        "Task approval and per-payment authentication are different control models."
+      ],
+      "actions": [
+        {
+          "action": "Baseline a single lending handoff",
+          "proposedOwner": "Lending operations lead",
+          "urgency": "Review this week",
+          "nextStep": "Measure incomplete applications, rework and elapsed time.",
+          "decisionDate": "2026-12-02"
+        },
+        {
+          "action": "Prototype a merchant question with source-linked answers",
+          "proposedOwner": "SME product lead",
+          "urgency": "Review this week",
+          "nextStep": "Use synthetic sales and settlement records.",
+          "decisionDate": "2026-12-02"
+        },
+        {
+          "action": "Test permission expiry and revocation",
+          "proposedOwner": "Payments risk lead",
+          "urgency": "Review this week",
+          "nextStep": "Run permitted, denied, expired and revoked scenarios.",
+          "decisionDate": "2026-12-02"
+        }
+      ],
+      "watch": [
+        "Rabobank implementation milestones and measured results.",
+        "Merchant availability and independently evidenced adoption.",
+        "Whether permission and authentication controls remain effective at execution."
+      ],
+      "relatedContent": []
+    },
+    {
+      "id": "brief-2026-11-26",
+      "title": "Conversation-to-action needs a resilience boundary",
+      "summary": "FAB’s personal-banking app launch and the Bank of England’s risk analysis point to the same design question: how to make AI actions useful while preserving authority and resilience.",
+      "status": "published",
+      "publishedAt": "2026-11-29",
+      "coverageDate": "2026-11-26",
+      "researchCutoff": "2026-11-29T14:08:13.840Z",
+      "researchStatus": "partial",
+      "coverageNote": "Researched retrospectively on 29 November 2026; not a contemporaneous morning edition. Selective global source review across six regions and tracks; completeness is not established, so coverage is partial. No qualifying Latin American announcement was verified for this window. Original event/source dates are preserved; items in a recap may predate its coverage day.",
+      "regionsReviewed": [
+        "north-america",
+        "europe",
+        "asia-pacific",
+        "middle-east",
+        "africa",
+        "latin-america"
+      ],
+      "tracksReviewed": [
+        "relationships",
+        "credit",
+        "transactions",
+        "trust",
+        "capabilities",
+        "transformation"
+      ],
+      "developmentIds": [
+        "development-2026-11-26-fab-first-conversational-banking",
+        "development-2026-11-26-boe-frontier-ai-resilience"
+      ],
+      "takeaways": [
+        "A personal-banking launch is a design reference, not proof of SME suitability.",
+        "Provider dependencies and agent permissions belong in the same risk review.",
+        "Regulator analysis must be distinguished from a new binding rule."
+      ],
+      "actions": [
+        {
+          "action": "Review one conversation-to-action design",
+          "proposedOwner": "Payments product and technology risk leads",
+          "urgency": "Review this week",
+          "nextStep": "Map approval authority, access limits, audit records and failure handling.",
+          "decisionDate": "2026-12-02"
+        }
+      ],
+      "watch": [
+        "Business-account eligibility and control details behind app announcements.",
+        "The status and scope of the UK initiatives cited by the report.",
+        "Evidence that agent controls work during incidents, not just demonstrations."
+      ],
+      "relatedContent": []
+    },
+    {
+      "id": "brief-2026-11-27",
+      "title": "Data partnerships remain central to lending intelligence",
+      "summary": "AFIS’s newly published bank–fintech discussion links transaction data with credit decisions and partnership economics. It offers a hypothesis to test rather than a proven lending uplift.",
+      "status": "published",
+      "publishedAt": "2026-11-29",
+      "coverageDate": "2026-11-27",
+      "researchCutoff": "2026-11-29T14:08:13.840Z",
+      "researchStatus": "partial",
+      "coverageNote": "Researched retrospectively on 29 November 2026; not a contemporaneous morning edition. Selective global source review across six regions and tracks; completeness is not established, so coverage is partial. No qualifying Latin American announcement was verified for this window. Original event/source dates are preserved; items in a recap may predate its coverage day.",
+      "regionsReviewed": [
+        "north-america",
+        "europe",
+        "asia-pacific",
+        "middle-east",
+        "africa",
+        "latin-america"
+      ],
+      "tracksReviewed": [
+        "relationships",
+        "credit",
+        "transactions",
+        "trust",
+        "capabilities",
+        "transformation"
+      ],
+      "developmentIds": [
+        "development-2026-11-27-afis-mobile-money-credit-context"
+      ],
+      "takeaways": [
+        "Separate a new publication from the date of the underlying panel or deployment.",
+        "A data partnership needs a consent model and a capital-allocation rationale."
+      ],
+      "actions": [
+        {
+          "action": "Assess a consented cash-flow-data partnership",
+          "proposedOwner": "SME credit and partnerships leads",
+          "urgency": "Review this week",
+          "nextStep": "Test data quality and repayment relevance before agreeing commercial terms.",
+          "decisionDate": "2026-12-02"
+        }
+      ],
+      "watch": [
+        "Primary evidence of lending outcomes from named institutions.",
+        "Data-access permissions, consumer safeguards and partner incentives."
+      ],
+      "relatedContent": []
+    },
+    {
+      "id": "brief-2026-11-28",
+      "title": "Week in perspective: useful workflows, bounded authority",
+      "summary": "Saturday retrospective: eight developments and publications dated 23–27 November connect lending, merchant tools, relationships and AI controls. The items below are earlier-week context, not new Saturday announcements.",
+      "status": "published",
+      "publishedAt": "2026-11-29",
+      "coverageDate": "2026-11-28",
+      "researchCutoff": "2026-11-29T14:08:13.840Z",
+      "researchStatus": "partial",
+      "coverageNote": "Researched retrospectively on 29 November 2026; not a contemporaneous morning edition. Selective global source review across six regions and tracks; completeness is not established, so coverage is partial. No qualifying Latin American announcement was verified for this window. Original event/source dates are preserved; items in a recap may predate its coverage day.",
+      "regionsReviewed": [
+        "north-america",
+        "europe",
+        "asia-pacific",
+        "middle-east",
+        "africa",
+        "latin-america"
+      ],
+      "tracksReviewed": [
+        "relationships",
+        "credit",
+        "transactions",
+        "trust",
+        "capabilities",
+        "transformation"
+      ],
+      "developmentIds": [
+        "development-2026-11-23-first-financial-ai-leadership",
+        "development-2026-11-24-danamon-aigl-agents",
+        "development-2026-11-25-pine-labs-merchant-agents",
+        "development-2026-11-25-rabobank-ncino-business-lending",
+        "development-2026-11-25-cashfree-agent-approval-controls",
+        "development-2026-11-26-boe-frontier-ai-resilience",
+        "development-2026-11-26-fab-first-conversational-banking",
+        "development-2026-11-27-afis-mobile-money-credit-context"
+      ],
+      "takeaways": [
+        "Specific banking workflows provide a clearer starting point than general AI ambition.",
+        "Company announcements need implementation evidence before benefits are treated as realised.",
+        "Payment controls should be enforced outside model prompts.",
+        "Personal-banking examples require a separate SME suitability assessment.",
+        "No in-window original announcement was established for several widely repeated agent-payment stories."
+      ],
+      "actions": [
+        {
+          "action": "Choose one workflow and an evidence gate",
+          "proposedOwner": "Business banking product lead",
+          "urgency": "Review this week",
+          "nextStep": "Compare a lending handoff, merchant question and RM-preparation pilot before funding.",
+          "decisionDate": "2026-12-01"
+        },
+        {
+          "action": "Check permissions before expanding agent autonomy",
+          "proposedOwner": "Operational risk lead",
+          "urgency": "Review this week",
+          "nextStep": "Require denial, expiry, escalation and revocation evidence.",
+          "decisionDate": "2026-12-03"
+        }
+      ],
+      "watch": [
+        "Implementation evidence behind the week’s partnership announcements.",
+        "New primary-source reporting from Latin America and under-covered markets.",
+        "The next verified development that materially changes an existing storyline."
+      ],
+      "relatedContent": []
+    },
+    {
+      "id": "brief-2026-11-29",
+      "title": "Sunday monitoring: payment authority and two channels of AI risk",
+      "summary": "No qualifying new business-banking development dated 29 November was verified in this partial review. Two late discoveries from 25 and 27 November add evidence on delegated payments and financial versus operational AI risk.",
+      "status": "published",
+      "coverageDate": "2026-11-29",
+      "researchCutoff": "2026-11-30T00:15:55Z",
+      "researchStatus": "partial",
+      "coverageNote": "Coverage window: 29 November 00:00–23:59 Asia/Jakarta; research completed the following morning. All six regions and workflow tracks were screened, but source verification was selective and several original pages were inaccessible. The selected records are late discoveries with original dates preserved, not Sunday announcements. Danamon's Sunday reporting repeats the existing 24 November event. No qualifying Sunday primary-source item was established for North America, Asia-Pacific, the Middle East or Latin America; Europe and Africa contribute earlier context only. This is not a verified globally quiet day.",
+      "regionsReviewed": [
+        "north-america",
+        "europe",
+        "asia-pacific",
+        "middle-east",
+        "africa",
+        "latin-america"
+      ],
+      "tracksReviewed": [
+        "relationships",
+        "credit",
+        "transactions",
+        "trust",
+        "capabilities",
+        "transformation"
+      ],
+      "developmentIds": [
+        "development-2026-11-27-truelayer-agentic-pay-by-bank",
+        "development-2026-11-25-sarb-ai-financial-operational-risks"
+      ],
+      "takeaways": [
+        "Analysis: an agent's ability to request a payment does not establish authority to execute it.",
+        "Treat a vendor pilot, scaled deployment and independently measured outcome as different evidence stages.",
+        "Analysis: AI-related borrower exposure and a bank's own operational dependencies need separate review.",
+        "Use original announcement dates: a Sunday article can repeat an earlier partnership.",
+        "Partial source access cannot support a claim that nothing happened globally."
+      ],
+      "actions": [
+        {
+          "action": "Define a bounded business-payment test",
+          "proposedOwner": "Business payments product lead",
+          "urgency": "Review this week",
+          "nextStep": "Use synthetic transactions to test out-of-limit requests, revoked mandates and disputed intent before any live pilot.",
+          "decisionDate": "2026-12-02"
+        },
+        {
+          "action": "Separate AI exposure and resilience reviews",
+          "proposedOwner": "Credit risk and operational risk leads",
+          "urgency": "Review this week",
+          "nextStep": "Compare an AI-sensitive borrower watchlist with common cloud, model and payment-provider dependencies.",
+          "decisionDate": "2026-12-03"
+        },
+        {
+          "action": "Resolve outstanding original sources",
+          "proposedOwner": "Signals editor",
+          "urgency": "Before editorial approval",
+          "nextStep": "Recheck FDIC IT-examination and SARB payments-strategy originals; keep unverified leads outside qualifying developments.",
+          "decisionDate": "2026-12-01"
+        }
+      ],
+      "watch": [
+        "Independent pilot results and an explicit business-account eligibility statement for delegated payments.",
+        "The FDIC IT-examination RFI original and Federal Register publication, before assigning a comment deadline or treating it as a rule.",
+        "New primary-source business-banking AI evidence from under-covered markets, especially Latin America."
+      ],
+      "publishedAt": "2026-12-03",
+      "relatedContent": []
+    },
+    {
+      "id": "brief-2026-11-30",
+      "title": "Measure the workflow, preserve review and test shared dependencies",
+      "summary": "Three dated primary-source publications connect NAB's reported credit-preparation results, the RBA's operational-risk assessment and Treasury's reviewable AI-assisted fraud-intake design. The Treasury example is adjacent workflow context, not a bank deployment.",
+      "status": "published",
+      "coverageDate": "2026-11-30",
+      "researchCutoff": "2026-12-01T00:06:18Z",
+      "researchStatus": "partial",
+      "coverageNote": "Coverage window: 30 November 2026, 00:00–23:59 Asia/Jakarta. All six regional and workflow groups were screened; source verification was selective, so this is partial research. Selected evidence comes from Australia and the US. No qualifying new primary-source item was established in Europe, the Middle East, Africa or Latin America in this screen; that is a coverage gap, not a claim that those regions were quiet. Resurfaced nCino, TrueLayer and FAB stories were deduplicated. No daily publication approval or production merge is implied.",
+      "regionsReviewed": [
+        "north-america",
+        "europe",
+        "asia-pacific",
+        "middle-east",
+        "africa",
+        "latin-america"
+      ],
+      "tracksReviewed": [
+        "relationships",
+        "credit",
+        "transactions",
+        "trust",
+        "capabilities",
+        "transformation"
+      ],
+      "developmentIds": [
+        "development-2026-11-30-nab-credit-ai-outcomes",
+        "development-2026-11-30-rba-ai-operational-resilience",
+        "development-2026-11-30-treasury-fraud-intake-review"
+      ],
+      "takeaways": [
+        "Separate achieved results from targets, and preparation speed from end-to-end customer outcomes.",
+        "Bank-reported results are useful benchmarks, not independently established returns for another institution.",
+        "AI risk assessment should include common providers and the continuity of essential business services.",
+        "Analysis: editable AI suggestions and explicit human disposition are useful boundaries for a triage experiment.",
+        "Publication date, event date and a downstream article's date are different; fresh coverage can repeat old news."
+      ],
+      "actions": [
+        {
+          "action": "Define credit-memo pilot evidence",
+          "proposedOwner": "Business lending product lead",
+          "urgency": "Review this week",
+          "nextStep": "Baseline drafting time, rework, review quality and customer turnaround separately; label targets before testing.",
+          "decisionDate": "2026-12-03"
+        },
+        {
+          "action": "Exercise shared-provider failure",
+          "proposedOwner": "Operational risk and business payments leads",
+          "urgency": "Review this week",
+          "nextStep": "Choose a model/cloud dependency and test a payment-service fallback with named escalation owners.",
+          "decisionDate": "2026-12-04"
+        },
+        {
+          "action": "Prototype reviewable fraud intake",
+          "proposedOwner": "Financial crime operations lead",
+          "urgency": "Before a live pilot",
+          "nextStep": "Use synthetic narratives; retain source text, field edits and reviewer referral decisions before considering customer data.",
+          "decisionDate": "2026-12-04"
+        }
+      ],
+      "watch": [
+        "Evidence that credit-preparation improvements translate into better full-process customer outcomes.",
+        "Regulator and industry follow-through on provider substitution and operational stress exercises.",
+        "Treasury's information-collection review through its stated 30 December comment date, without treating it as a banking requirement."
+      ],
+      "publishedAt": "2026-12-03",
+      "relatedContent": []
+    },
+    {
+      "id": "brief-2026-12-01",
+      "title": "1 December: banking AI moves into operational handoffs",
+      "summary": "Three primary-source updates connect operational agents, credit closing and shared fraud intelligence. This is a partial global review, not a quiet-day assessment.",
+      "status": "published",
+      "coverageDate": "2026-12-01",
+      "researchCutoff": "2026-12-02T00:05:47Z",
+      "researchStatus": "partial",
+      "coverageNote": "All six regions and tracks were searched. Selected sources cover Asia-Pacific, North America and Europe. Middle East, Africa and Latin America leads lacked sufficient primary-date verification or qualifying novelty; those coverage gaps do not establish quiet areas. Research is not exhaustive and outcomes remain attributed company claims.",
+      "regionsReviewed": [
+        "north-america",
+        "europe",
+        "asia-pacific",
+        "middle-east",
+        "africa",
+        "latin-america"
+      ],
+      "tracksReviewed": [
+        "relationships",
+        "credit",
+        "transactions",
+        "trust",
+        "capabilities",
+        "transformation"
+      ],
+      "developmentIds": [
+        "development-2026-12-01-mufg-aws-operations-architecture",
+        "development-2026-12-01-lama-finastra-closing",
+        "development-2026-12-01-fraudfense-shared-intelligence"
+      ],
+      "takeaways": [
+        "Analysis: operational meaning and clear authority should precede broader agent permissions.",
+        "Analysis: measure the complete approval-to-funding journey, including document exceptions and rework.",
+        "Analysis: fraud intelligence needs provenance and dispute controls alongside detection performance.",
+        "Analysis: an announced architecture, available integration and independently measured outcome represent different evidence stages.",
+        "Analysis: use-case connections help practitioners explore the news; they do not prove deployment of the site's prototypes."
+      ],
+      "actions": [
+        {
+          "action": "Propose a bounded transaction-workflow agent evaluation.",
+          "proposedOwner": "Head of Transaction Banking Operations with AI Risk",
+          "urgency": "This week",
+          "nextStep": "Choose one documented workflow, define prohibited actions and create exception test cases.",
+          "decisionDate": "2026-12-04"
+        },
+        {
+          "action": "Review approval-to-closing reconciliation as a lending experiment.",
+          "proposedOwner": "Head of Business Lending with Credit Operations",
+          "urgency": "This week",
+          "nextStep": "Compare approved terms with generated documents on an anonymised sample; record rework and reviewer overrides.",
+          "decisionDate": "2026-12-07"
+        },
+        {
+          "action": "Scope a shared-fraud-evidence feasibility review.",
+          "proposedOwner": "Head of Financial Crime with Privacy Counsel",
+          "urgency": "This week",
+          "nextStep": "Document lawful data scope, source provenance, retention and customer dispute handling before any pilot decision.",
+          "decisionDate": "2026-12-07"
+        }
+      ],
+      "watch": [
+        "Evidence of measured bank outcomes for operational agents, with baselines and exception rates.",
+        "Named bank implementation evidence and approval-to-document error metrics for lending integrations.",
+        "Confirmed scope and controls for wider fraud-information exchange, including attribution of claimed benefits."
+      ],
+      "publishedAt": "2026-12-03",
+      "relatedContent": []
+    },
+    {
+      "id": "brief-2026-12-02",
+      "title": "2 December: test credit policy and preserve authority",
+      "summary": "ABN AMRO reports SME policy-testing results. Two late discoveries from 1 December add South African governance discussion and Thai agent-payment proof-of-concept evidence. Global research remains partial.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "coverageDate": "2026-12-02",
+      "researchCutoff": "2026-12-03T00:01:40Z",
+      "researchStatus": "partial",
+      "coverageNote": "Six regions and six tracks were searched. One selected announcement is dated 2 December; two are explicitly labelled 1 December late discoveries and retain those event/source dates. North America, Middle East and Latin America leads did not yield selected qualifying primary evidence; relationship-management coverage was limited. These are coverage gaps, not quiet-area findings. No exhaustive worldwide or independently measured performance claim is made. Published retrospectively on 2026-12-11; action and watch dates reflect the original research cutoff and remain historical proposals, not current assignments.",
+      "regionsReviewed": [
+        "north-america",
+        "europe",
+        "asia-pacific",
+        "middle-east",
+        "africa",
+        "latin-america"
+      ],
+      "tracksReviewed": [
+        "relationships",
+        "credit",
+        "transactions",
+        "trust",
+        "capabilities",
+        "transformation"
+      ],
+      "developmentIds": [
+        "development-2026-12-02-abn-amro-taktile-policy-pilot",
+        "development-2026-12-01-sa-ai-governance-discussion",
+        "development-2026-12-01-mastercard-krungthai-agent-payments"
+      ],
+      "takeaways": [
+        "Analysis: evaluate faster policy experimentation separately from borrower decision speed and realised loan performance.",
+        "Analysis: historical eligibility gains need held-out and segment-level validation before policy changes.",
+        "Analysis: discussion papers create opportunities to contribute evidence; they do not automatically create binding requirements.",
+        "Analysis: payment-agent tests need traceable intent and authorization as well as a successful transfer.",
+        "Analysis: original event dates protect storyline timelines when important evidence is discovered a day late."
+      ],
+      "actions": [
+        {
+          "action": "Propose a controlled SME credit-policy evaluation.",
+          "proposedOwner": "Head of SME Credit with Model Validation",
+          "urgency": "This week",
+          "nextStep": "Select one proposed rule change and define a held-out dataset, segment tests and approval criteria.",
+          "decisionDate": "2026-12-07"
+        },
+        {
+          "action": "Assess whether to contribute to South Africa's AI governance discussion.",
+          "proposedOwner": "Head of Regulatory Affairs with AI Governance",
+          "urgency": "Plan this month",
+          "nextStep": "Review the full paper when accessible, map accountable owners and prepare evidence questions ahead of the 26 February 2027 response deadline.",
+          "decisionDate": "2026-12-11"
+        },
+        {
+          "action": "Scope an agent-payment acceptance sandbox.",
+          "proposedOwner": "Head of Merchant Payments with Fraud and Operations",
+          "urgency": "Next week",
+          "nextStep": "Specify consent refusal, authorization expiry and reconciliation test cases; keep corporate signing authority out of scope until separately assessed.",
+          "decisionDate": "2026-12-08"
+        }
+      ],
+      "watch": [
+        "Named production follow-through and out-of-time performance evidence after the credit-policy pilot.",
+        "Access to the full South African discussion paper and any subsequent official clarification, preserving its non-binding status.",
+        "Evidence on agent-payment consent, disputes and merchant reconciliation beyond proof-of-concept transactions."
+      ],
+      "relatedContent": []
+    },
+    {
+      "id": "brief-2026-12-03",
+      "title": "3 December: AI dependencies, commercial treasury and financing risk",
+      "summary": "EBA adds sector evidence on payment agents and provider concentration; RBC outlines commercial treasury plans; PBOC highlights AI financing spillovers. The global review is partial.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "coverageDate": "2026-12-03",
+      "researchCutoff": "2026-12-04T00:04:44Z",
+      "researchStatus": "partial",
+      "coverageNote": "All six regions and tracks were searched. Selected primary evidence covers Europe, North America and Asia-Pacific. Africa, Middle East and Latin America searches did not establish additional selected new primary evidence; these are coverage limitations, not quiet areas. EBA PDF text was opened, but its visual rendering and HTML release failed retrieval; the supplementary HTML link is explicitly unverified. Existing events and pending 2 December candidates were deduplicated. Published retrospectively on 2026-12-11; action and watch dates reflect the original research cutoff and remain historical proposals, not current assignments.",
+      "regionsReviewed": [
+        "north-america",
+        "europe",
+        "asia-pacific",
+        "middle-east",
+        "africa",
+        "latin-america"
+      ],
+      "tracksReviewed": [
+        "relationships",
+        "credit",
+        "transactions",
+        "trust",
+        "capabilities",
+        "transformation"
+      ],
+      "developmentIds": [
+        "development-2026-12-03-eba-ai-concentration-payments",
+        "development-2026-12-03-rbc-commercial-ai-treasury-plans",
+        "development-2026-12-03-pboc-ai-financing-risk"
+      ],
+      "takeaways": [
+        "Analysis: separate live use, pilots and development when comparing agent-payment adoption.",
+        "Analysis: map the complete dependency chain, including cloud, model and integration tools.",
+        "Analysis: commercial treasury AI needs a clear boundary between advice and execution.",
+        "Analysis: AI-sector exposure includes financing chains and shared counterparties, alongside technology risk.",
+        "Analysis: forward-looking service plans and official risk commentary do not establish independently measured bank outcomes."
+      ],
+      "actions": [
+        {
+          "action": "Review one payment-agent dependency chain.",
+          "proposedOwner": "Head of Payments Technology with Operational Risk",
+          "urgency": "Next week",
+          "nextStep": "Map provider and API dependencies, identify an accountable owner and rehearse a fallback scenario.",
+          "decisionDate": "2026-12-09"
+        },
+        {
+          "action": "Scope a commercial treasury advice experiment.",
+          "proposedOwner": "Head of Transaction Banking with Treasury Product",
+          "urgency": "Next week",
+          "nextStep": "Use anonymised cash-position cases, disclose assumptions and test reviewer correction before any execution feature.",
+          "decisionDate": "2026-12-10"
+        },
+        {
+          "action": "Challenge AI-linked portfolio concentration assumptions.",
+          "proposedOwner": "Chief Credit Officer with Portfolio Risk",
+          "urgency": "Next week",
+          "nextStep": "Sample borrowers and map common customers, funding sources and refinancing dependencies for stress review.",
+          "decisionDate": "2026-12-11"
+        }
+      ],
+      "watch": [
+        "Whether payment-agent pilots progress into production with published control and outcome evidence.",
+        "Specific commercial treasury launches, controls and customer evidence following RBC's forward-looking remarks.",
+        "Concrete policy instruments or exposure evidence following the PBOC financing-risk speech."
+      ],
+      "relatedContent": []
+    },
+    {
+      "id": "brief-2026-12-04",
+      "title": "4 December: currency exposure, task-specific tools and controlled finance agents",
+      "summary": "BIS adds FX borrowing research, the ECB describes its AI operating controls, and a late-discovered Noah/Catena announcement targets corporate finance workflows. Research remains partial.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "coverageDate": "2026-12-04",
+      "researchCutoff": "2026-12-04T23:59:50Z",
+      "researchStatus": "partial",
+      "coverageNote": "All six regions and tracks were searched. Two selected sources are dated 4 December; Noah's announcement is an explicitly labelled 3 December late discovery. Evidence selected here is global or European. No additional qualifying new primary event was established for North America, Asia-Pacific, Middle East, Africa or Latin America; those are coverage limitations, not quiet-area findings. Previously published and pending-edition events were deduplicated. Source assertions are not independently demonstrated outcomes. Published retrospectively on 2026-12-11; action and watch dates reflect the original research cutoff and remain historical proposals, not current assignments.",
+      "regionsReviewed": [
+        "north-america",
+        "europe",
+        "asia-pacific",
+        "middle-east",
+        "africa",
+        "latin-america"
+      ],
+      "tracksReviewed": [
+        "relationships",
+        "credit",
+        "transactions",
+        "trust",
+        "capabilities",
+        "transformation"
+      ],
+      "developmentIds": [
+        "development-2026-12-04-bis-ai-fx-borrowing",
+        "development-2026-12-04-ecb-task-specific-ai-controls",
+        "development-2026-12-03-noah-catena-finance-agents"
+      ],
+      "takeaways": [
+        "Analysis: AI-sector credit exposure includes currency mismatch and refinancing dependencies.",
+        "Analysis: research scenarios should inform stress tests without becoming unsupported borrower-risk conclusions.",
+        "Analysis: task-specific AI needs a defined evidence set, accountable owner and correction path.",
+        "Analysis: permission enforcement should be tested independently of an agent's ability to reason about a payment.",
+        "Analysis: operational usage, announced capability and independently measured outcomes remain different evidence stages."
+      ],
+      "actions": [
+        {
+          "action": "Review AI-linked borrower currency exposures.",
+          "proposedOwner": "Head of Portfolio Risk with Credit Treasury",
+          "urgency": "Next week",
+          "nextStep": "Map debt and revenue currencies, hedge expiry and refinancing dates for a small borrower sample.",
+          "decisionDate": "2026-12-10"
+        },
+        {
+          "action": "Evaluate a bounded document assistant.",
+          "proposedOwner": "Head of Banking Operations with AI Governance",
+          "urgency": "Next week",
+          "nextStep": "Define a reference set, evidence requirements, reviewer accountability and correction handling.",
+          "decisionDate": "2026-12-11"
+        },
+        {
+          "action": "Test corporate payment-agent authority controls.",
+          "proposedOwner": "Head of Transaction Banking with Fraud and Technology",
+          "urgency": "Next week",
+          "nextStep": "Specify negative sandbox tests covering supplier changes, exceeded limits, revoked mandates and reconciliation.",
+          "decisionDate": "2026-12-11"
+        }
+      ],
+      "watch": [
+        "Further evidence on AI borrowers' hedging, refinancing and effects on other borrowers' funding costs.",
+        "Measured task-level accuracy and review outcomes as institutional AI tools expand.",
+        "Named enterprise implementations and independently tested authority enforcement for finance agents."
+      ],
+      "relatedContent": []
+    },
+    {
+      "id": "brief-2026-12-05",
+      "title": "5 December monitoring: two governance discoveries, no verified new-day event",
+      "summary": "Partial Saturday research adds two late-discovered 3 December sources: RBI model-risk guidance and the UK AI Consortium report. No newly dated 5 December event was verified for selection; this is not a quiet-day finding.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "coverageDate": "2026-12-05",
+      "researchCutoff": "2026-12-05T23:57:55Z",
+      "researchStatus": "partial",
+      "coverageNote": "All six regions and tracks were searched. Both selected developments are explicitly labelled 3 December late discoveries, with original dates retained. No qualifying new 5 December event was established in this limited review. Primary verification was strongest for Europe and Asia-Pacific; North America, Middle East, Africa, Latin America and commercial relationship-management coverage remain incomplete. Gaps are not quiet-area findings. Existing and pending-edition events were deduplicated. Published retrospectively on 2026-12-11; action and watch dates reflect the original research cutoff and remain historical proposals, not current assignments.",
+      "regionsReviewed": [
+        "north-america",
+        "europe",
+        "asia-pacific",
+        "middle-east",
+        "africa",
+        "latin-america"
+      ],
+      "tracksReviewed": [
+        "relationships",
+        "credit",
+        "transactions",
+        "trust",
+        "capabilities",
+        "transformation"
+      ],
+      "developmentIds": [
+        "development-2026-12-03-rbi-model-risk-guidance",
+        "development-2026-12-03-uk-ai-consortium-report"
+      ],
+      "takeaways": [
+        "Analysis: regulatory guidance and a member-authored research report carry different authority.",
+        "Analysis: material AI workflows require evidence across models, retrieval, tools and vendors.",
+        "Analysis: oversight should be tested for authority and timing, not represented by a nominal reviewer alone.",
+        "Analysis: action permissions and traceability matter when AI moves from advice into execution.",
+        "Analysis: late discoveries belong in the timeline under their original event dates."
+      ],
+      "actions": [
+        {
+          "action": "Review a material AI workflow against applicable model-risk guidance.",
+          "proposedOwner": "Head of Model Risk with Compliance and Business Operations",
+          "urgency": "Next week",
+          "nextStep": "Confirm institutional applicability, map model and tool components and identify missing validation or action-control evidence.",
+          "decisionDate": "2026-12-11"
+        },
+        {
+          "action": "Exercise an AI intervention and fallback scenario.",
+          "proposedOwner": "Head of Operational Risk with AI Product Owner",
+          "urgency": "Next week",
+          "nextStep": "Inject a retrieval or tool failure in a sandbox and measure whether the authorized reviewer can detect, intervene and recover in time.",
+          "decisionDate": "2026-12-11"
+        }
+      ],
+      "watch": [
+        "Official RBI clarification on implementation questions, keeping guidance scope distinct from other Directions.",
+        "Separately issued Bank/FCA policy or consultation following the Consortium discussion; none is inferred from this report.",
+        "Published evidence that banks can trace agent actions and intervene effectively across shared-provider failures."
+      ],
+      "relatedContent": []
+    },
+    {
+      "id": "brief-2026-12-06",
+      "title": "6 December monitoring: primary verification incomplete",
+      "summary": "This partial Sunday review established no qualifying new development with verified original evidence and publication dates. Several secondary leads remain unresolved; this does not establish a quiet day.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "coverageDate": "2026-12-06",
+      "researchCutoff": "2026-12-07T02:43:35Z",
+      "researchStatus": "partial",
+      "coverageNote": "Six regions and six tracks were searched. Secondary leads on agent access, cyber resilience and payment-fraud plans lacked sufficient verified original evidence or exact publication dates for inclusion. Other coverage repeated earlier events, including developments already pending in previous editions. Primary verification remains incomplete across the reviewed scope. No new event, measured outcome, quiet-area finding or actionable bank commitment is asserted. The run began at 09:42 Asia/Jakarta, after its scheduled 07:00 start; the actual research cutoff is shown. Published retrospectively on 2026-12-11; action and watch dates reflect the original research cutoff and remain historical proposals, not current assignments.",
+      "regionsReviewed": [
+        "north-america",
+        "europe",
+        "asia-pacific",
+        "middle-east",
+        "africa",
+        "latin-america"
+      ],
+      "tracksReviewed": [
+        "relationships",
+        "credit",
+        "transactions",
+        "trust",
+        "capabilities",
+        "transformation"
+      ],
+      "developmentIds": [],
+      "takeaways": [
+        "Research finding: no qualifying new development was established in this limited review; absence of a selected event is not evidence of no global developments.",
+        "Editorial treatment: unresolved secondary leads are excluded, and previously dated events retain their original timeline dates."
+      ],
+      "actions": [],
+      "watch": [],
+      "relatedContent": []
+    },
+    {
+      "id": "brief-2026-12-07",
+      "title": "7 December: authentication policies, cyber-plan review and engineering agents",
+      "summary": "Glia announces reusable verification policies; ECB confirms ongoing cyber-plan review; a late-discovered AWS case describes CLICX engineering-agent use. Global coverage remains partial.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "coverageDate": "2026-12-07",
+      "researchCutoff": "2026-12-08T00:49:41Z",
+      "researchStatus": "partial",
+      "coverageNote": "All six regions and tracks were searched. Selected original sources cover North America, Europe and Asia-Pacific. CLICX is a 4 December late discovery, not a new bank launch. Africa, Middle East and Latin America leads lacked sufficient verified original evidence or novelty for selection; those are gaps, not quiet areas. The run triggered at 07:47 Asia/Jakarta, after its scheduled 07:00 start. Company capabilities and official statements are distinguished from measured outcomes. Published retrospectively on 2026-12-11; action and watch dates reflect the original research cutoff and remain historical proposals, not current assignments.",
+      "regionsReviewed": [
+        "north-america",
+        "europe",
+        "asia-pacific",
+        "middle-east",
+        "africa",
+        "latin-america"
+      ],
+      "tracksReviewed": [
+        "relationships",
+        "credit",
+        "transactions",
+        "trust",
+        "capabilities",
+        "transformation"
+      ],
+      "developmentIds": [
+        "development-2026-12-07-glia-authentication-workflows",
+        "development-2026-12-07-ecb-frontier-ai-plan-review",
+        "development-2026-12-04-clicx-aws-engineering-agents"
+      ],
+      "takeaways": [
+        "Analysis: reusable authentication does not by itself prove authority to act for a business.",
+        "Analysis: higher-risk tasks need explicit verification and signing-policy tests.",
+        "Analysis: cyber resilience plans need demonstrable controls and recovery evidence.",
+        "Analysis: engineering-agent evaluation should include omissions and unsafe-change risks.",
+        "Analysis: vendor disclosures, supervisory updates and verified outcomes represent different evidence stages."
+      ],
+      "actions": [
+        {
+          "action": "Test authentication and signing authority separately.",
+          "proposedOwner": "Head of Business Servicing with Identity and Fraud",
+          "urgency": "This week",
+          "nextStep": "Run sandbox cases for reused authentication, high-risk step-up checks and revoked company mandates.",
+          "decisionDate": "2026-12-11"
+        },
+        {
+          "action": "Challenge one cyber resilience plan with operational evidence.",
+          "proposedOwner": "Chief Information Security Officer with Operational Risk",
+          "urgency": "This week",
+          "nextStep": "Map shared providers and demonstrate recovery ownership, fallback and remediation evidence for a selected scenario.",
+          "decisionDate": "2026-12-11"
+        },
+        {
+          "action": "Evaluate an engineering agent on architecture mapping.",
+          "proposedOwner": "Head of Engineering with Technology Risk",
+          "urgency": "Next week",
+          "nextStep": "Compare read-only generated maps with a reviewed baseline and log missing dependencies before expanding access.",
+          "decisionDate": "2026-12-15"
+        }
+      ],
+      "watch": [
+        "Named bank implementations and independently measured authentication or fraud outcomes for agent workflows.",
+        "Published ECB cyber-plan review findings and good practices, once actually released.",
+        "Engineering-agent evidence separating AI contribution from broader cloud and process improvements."
+      ],
+      "relatedContent": []
+    },
+    {
+      "id": "brief-2026-12-08",
+      "title": "8 December: lending handoffs, agent access and corporate-bank research",
+      "summary": "Finastra/nCino target servicing integration; BPI proposes agent-access principles; a late-discovered AlphaSense agreement covers Deutsche Bank's corporate and investment front office. Research is partial.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "coverageDate": "2026-12-08",
+      "researchCutoff": "2026-12-08T23:57:24Z",
+      "researchStatus": "partial",
+      "coverageNote": "Six regions and six tracks were searched. Selected evidence covers North America and Europe; Asia-Pacific, Middle East, Africa and Latin America verification/novelty gaps remain. Those gaps are not quiet-area findings. AlphaSense is an explicitly dated 7 December late discovery. Product/integration assertions are company claims and BPI principles are proposals, not law. No independently measured banking outcome is established. Scheduler triggered at 06:56 Asia/Jakarta; actual cutoff is retained. Published retrospectively on 2026-12-11; action and watch dates reflect the original research cutoff and remain historical proposals, not current assignments.",
+      "regionsReviewed": [
+        "north-america",
+        "europe",
+        "asia-pacific",
+        "middle-east",
+        "africa",
+        "latin-america"
+      ],
+      "tracksReviewed": [
+        "relationships",
+        "credit",
+        "transactions",
+        "trust",
+        "capabilities",
+        "transformation"
+      ],
+      "developmentIds": [
+        "development-2026-12-08-finastra-ncino-servicing",
+        "development-2026-12-08-bpi-agent-access-principles",
+        "development-2026-12-07-deutsche-bank-alphasense"
+      ],
+      "takeaways": [
+        "Analysis: reliable lending handoffs are infrastructure for AI, not proof of autonomous credit decisions.",
+        "Analysis: agent-access arrangements need identity, authority and accountability to be considered separately.",
+        "Analysis: trade-group proposals should not be presented as binding requirements.",
+        "Analysis: client research needs evidence quality, freshness and source-entitlement checks.",
+        "Analysis: announced capabilities and expanded access need independent outcome evaluation before scaling."
+      ],
+      "actions": [
+        {
+          "action": "Review approved-term transfer into servicing.",
+          "proposedOwner": "Head of Commercial Lending with Credit Operations",
+          "urgency": "This week",
+          "nextStep": "Compare approved terms with servicing records and define exception ownership on an anonymised sample.",
+          "decisionDate": "2026-12-14"
+        },
+        {
+          "action": "Assess an agent-access partnership's authority model.",
+          "proposedOwner": "Head of Digital Banking with Legal and Fraud",
+          "urgency": "This week",
+          "nextStep": "Document channel permissions, revocation, company mandates, evidence retention and unresolved liability questions.",
+          "decisionDate": "2026-12-14"
+        },
+        {
+          "action": "Evaluate a cited corporate-client preparation brief.",
+          "proposedOwner": "Head of Relationship Management with AI Product",
+          "urgency": "Next week",
+          "nextStep": "Test factual support, source freshness, entitlement and reviewer corrections against a reference set.",
+          "decisionDate": "2026-12-16"
+        }
+      ],
+      "watch": [
+        "Named bank implementations and measured reconciliation outcomes for origination-to-servicing integrations.",
+        "Official regulatory responses or adopted standards on agent access, distinct from trade-group advocacy.",
+        "Evidence on front-office research accuracy, uptake and client outcomes after enterprise AI agreements."
+      ],
+      "relatedContent": []
+    },
+    {
+      "id": "brief-2026-12-10",
+      "title": "10 December: banking context and resilience evidence",
+      "summary": "A financial AI product launch and a late-discovered ECB speech sharpen two questions: can banking answers be reconciled, and can critical dependencies be changed safely? Two selected developments; research remains partial.",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "coverageDate": "2026-12-10",
+      "researchCutoff": "2026-12-11T00:00:03Z",
+      "researchStatus": "partial",
+      "coverageNote": "Six regions and six tracks searched. Opened original evidence supports North America and Europe only. Asia-Pacific, Middle East, Africa and Latin America lack sufficiently verified new evidence in this run; this is not a quiet-area finding. Some original pages were inaccessible and excluded. The ECB item retains its 9 December date as a late discovery; it does not complete the missing 9 December coverage edition. Published retrospectively on 2026-12-11; action and watch dates reflect the original research cutoff and remain historical proposals, not current assignments.",
+      "regionsReviewed": [
+        "north-america",
+        "europe",
+        "asia-pacific",
+        "middle-east",
+        "africa",
+        "latin-america"
+      ],
+      "tracksReviewed": [
+        "relationships",
+        "credit",
+        "transactions",
+        "trust",
+        "capabilities",
+        "transformation"
+      ],
+      "developmentIds": [
+        "development-2026-12-10-databricks-financial-context-engines",
+        "development-2026-12-09-ecb-cryptography-preparedness"
+      ],
+      "takeaways": [
+        "Analysis: evaluate banking AI against authorised definitions and reconciled calculations, not persuasive output alone.",
+        "Analysis: treat supplier and cryptographic dependencies as a business-service resilience question with accountable owners.",
+        "Evidence discipline: product assertions, supervisory remarks and independently measured deployment outcomes are different evidence classes."
+      ],
+      "actions": [
+        {
+          "action": "Design a bounded evaluation for credit exposure answers",
+          "proposedOwner": "Data platform lead with commercial credit risk",
+          "urgency": "medium",
+          "nextStep": "Select approved test data and reconciled reference answers; record definition, permission and traceability failures.",
+          "decisionDate": "2026-12-14"
+        },
+        {
+          "action": "Review cryptographic dependencies of critical banking services",
+          "proposedOwner": "CISO with payments and operational resilience leads",
+          "urgency": "high",
+          "nextStep": "Check inventory completeness, supplier transition evidence and accountable owners; identify the first unresolved dependency.",
+          "decisionDate": "2026-12-14"
+        }
+      ],
+      "watch": [
+        "Independent bank evaluations with reproducible accuracy and control evidence for packaged financial context.",
+        "Formal supervisory follow-up or dated requirements beyond speeches on cryptographic readiness.",
+        "Verified original releases for regional leads excluded from today's partial research."
+      ],
+      "relatedContent": []
+    }
+  ]
+}
